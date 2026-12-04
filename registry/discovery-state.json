@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-03T09:17:10.615217+00:00",
+  "updated_at": "2026-12-04T16:10:56.858367+00:00",
   "source": "commit_pinned_github_api_observations",
   "repositories": {
     "adobe/skills": {
@@ -9,9 +9,9 @@
       "publisher_account": "adobe",
       "repository_url": "https://github.com/adobe/skills",
       "default_branch": "main",
-      "commit_sha": "974f2b8ed437f72ba6ceeade5bb067bda5f0fcea",
-      "tree_sha": "eae4c572c4c907cd00ef8cd8c988d46540449239",
-      "checked_at": "2026-12-03T09:16:05.991613+00:00",
+      "commit_sha": "7c5b53bcffc6ea7d153472a38084c20f966992c9",
+      "tree_sha": "13f27191342bb7c02d22e36fc158cab71aff33f1",
+      "checked_at": "2026-12-04T16:09:49.261636+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -143,6 +143,7 @@
         "plugins/aem/edge-delivery-services/skills/testing-blocks/SKILL.md",
         "plugins/aem/edge-delivery-services/skills/ue-component-model/SKILL.md",
         "plugins/aem/forms/edge-delivery-services/skills/create-custom-component/SKILL.md",
+        "plugins/aem/forms/edge-delivery-services/skills/style-form/SKILL.md",
         "plugins/aem/project-management/skills/auth/SKILL.md",
         "plugins/aem/project-management/skills/handover-admin/SKILL.md",
         "plugins/aem/project-management/skills/handover-author/SKILL.md",
@@ -539,8 +540,8 @@
         {
           "path": "plugins/aem/cloud-service/skills/code-assessment/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bb881b537c76a5fc030d9b00479c44f70459d94e",
-          "size_bytes": 12436,
+          "blob_sha": "9e33f362b8a893d6ce36ea190ff2b369837b9ca1",
+          "size_bytes": 12788,
           "classification": "skill_path_candidate"
         },
         {
@@ -637,8 +638,8 @@
         {
           "path": "plugins/aem/cloud-service/skills/migration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "83597cc29cfd82d5b3491a2d282b65252cc95222",
-          "size_bytes": 19521,
+          "blob_sha": "a214867c151596035384d4aec81f58b15fcc98d4",
+          "size_bytes": 20029,
           "classification": "skill_path_candidate"
         },
         {
@@ -882,7 +883,7 @@
         {
           "path": "plugins/aem/edge-delivery-services/skills/migrate-header/SKILL.md",
           "mode": "100644",
-          "blob_sha": "3ca164a04aacd625cdab4739636e50309c2570f7",
+          "blob_sha": "b1c70a4d5fc21fbf8ef92cd5d55bba52b2fa87f9",
           "size_bytes": 12308,
           "classification": "skill_path_candidate"
         },
@@ -924,7 +925,7 @@
         {
           "path": "plugins/aem/edge-delivery-services/skills/snowflake/SKILL.md",
           "mode": "100644",
-          "blob_sha": "05437a5518d65117707c671135af67a18b65209a",
+          "blob_sha": "6e8badbbeeb3176fa274c0a4a5e33c37df7b5f80",
           "size_bytes": 14975,
           "classification": "skill_path_candidate"
         },
@@ -947,6 +948,13 @@
           "mode": "100644",
           "blob_sha": "946b18dacabb3c9cd3d43160cec4cea983fe198f",
           "size_bytes": 20031,
+          "classification": "skill_path_candidate"
+        },
+        {
+          "path": "plugins/aem/forms/edge-delivery-services/skills/style-form/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "cd6aaa8f05b2a221a6d6c158eaf1692157abcde2",
+          "size_bytes": 6333,
           "classification": "skill_path_candidate"
         },
         {
@@ -1071,8 +1079,8 @@
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-admin-ui/SKILL.md",
           "mode": "100644",
-          "blob_sha": "55608a493c7327126903c8484f83bc057b52fdb3",
-          "size_bytes": 27881,
+          "blob_sha": "6c2c4b789df21b7096dcf3af12028a75c929e743",
+          "size_bytes": 25577,
           "classification": "skill_path_candidate"
         },
         {
@@ -1085,43 +1093,43 @@
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-business-config/SKILL.md",
           "mode": "100644",
-          "blob_sha": "625f5954cb2cbc9dcc30884dd6aa8b2668845c27",
-          "size_bytes": 11118,
+          "blob_sha": "62065273418bed20a57cbb1b8c579bb227d1b530",
+          "size_bytes": 12579,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-eventing/SKILL.md",
           "mode": "100644",
-          "blob_sha": "10a112253229284cb6a5891193b48cf11e48fb7a",
-          "size_bytes": 15289,
+          "blob_sha": "f2343594f6e2092a920bab63b2a67e9cef993e7f",
+          "size_bytes": 14665,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-init/SKILL.md",
           "mode": "100644",
-          "blob_sha": "507b5339319c9a280cfd28fa144ad2eeee15596a",
+          "blob_sha": "55a1b7aab0673c9ee7fc7171b7a317d18f32871f",
           "size_bytes": 7057,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-storage/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8e244249cf80732a604c2ac9824bb094193fb626",
-          "size_bytes": 23878,
+          "blob_sha": "060f247a03468e53b695197ca33bc48df94a71bf",
+          "size_bytes": 23257,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/commerce/app-management/skills/commerce-app-webhooks/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e8fe8220450f874d22531b52c58fc337e33c990c",
-          "size_bytes": 11488,
+          "blob_sha": "7e9f0d6b532b8443d90ce68139c210ed554201cf",
+          "size_bytes": 14318,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/commerce/app-migration/skills/commerce-app-migrate/SKILL.md",
           "mode": "100644",
-          "blob_sha": "977dac26ec6b0548a6ed5a470bf9b864a144b978",
-          "size_bytes": 20966,
+          "blob_sha": "cca770a7e91deadb2608493991be3afd914de95b",
+          "size_bytes": 20569,
           "classification": "skill_path_candidate"
         },
         {
@@ -1541,7 +1549,7 @@
       "default_branch": "main",
       "commit_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "tree_sha": "836d15670508d6a4cfaac865f9ecdcde4abdfa4a",
-      "checked_at": "2026-12-03T09:16:07.265878+00:00",
+      "checked_at": "2026-12-04T16:09:50.490415+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -5653,7 +5661,7 @@
       "default_branch": "main",
       "commit_sha": "4a6c651889c97cc9140580363c73e0eb17379c2b",
       "tree_sha": "19d28f03edbc916e85ce68733993170952071b0d",
-      "checked_at": "2026-12-03T09:16:08.289681+00:00",
+      "checked_at": "2026-12-04T16:09:51.482064+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -6891,7 +6899,7 @@
       "default_branch": "main",
       "commit_sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "tree_sha": "daa41fe0894d7ca4167fd919de6fb30400d31a6d",
-      "checked_at": "2026-12-03T09:16:11.487723+00:00",
+      "checked_at": "2026-12-04T16:09:54.622606+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -7186,7 +7194,7 @@
       "default_branch": "main",
       "commit_sha": "336e2211c39e45fd15bbe8253776c7a1c306ef66",
       "tree_sha": "ef2cb1172e86aa1eed92957812a96efa339b843c",
-      "checked_at": "2026-12-03T09:16:17.504383+00:00",
+      "checked_at": "2026-12-04T16:09:57.890778+00:00",
       "license_spdx": "MIT-0",
       "license_name": "MIT No Attribution",
       "license_key": "mit-0",
@@ -7561,7 +7569,7 @@
       "default_branch": "main",
       "commit_sha": "47eb3888eb42aef074fcb617931bf6e5934e45d9",
       "tree_sha": "d502f8a7e5d1393eb3d684f108f9db35d477c157",
-      "checked_at": "2026-12-03T09:16:39.894071+00:00",
+      "checked_at": "2026-12-04T16:10:22.317479+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -9368,7 +9376,7 @@
       "default_branch": "main",
       "commit_sha": "0d6915c5bfff79282e40e424394e9691cafd488d",
       "tree_sha": "2b5ca42340c40c0329328449d8083001bc2799d5",
-      "checked_at": "2026-12-03T09:16:18.588260+00:00",
+      "checked_at": "2026-12-04T16:09:58.930162+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -9493,7 +9501,7 @@
       "default_branch": "main",
       "commit_sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
       "tree_sha": "8cd03bb3941496e441d6248aaae2429a35b93cc3",
-      "checked_at": "2026-12-03T09:16:19.512176+00:00",
+      "checked_at": "2026-12-04T16:09:59.791167+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -9532,7 +9540,7 @@
       "default_branch": "main",
       "commit_sha": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
       "tree_sha": "f825b9bda77623e302a89370c87c91b4e21d48a8",
-      "checked_at": "2026-12-03T09:16:20.510432+00:00",
+      "checked_at": "2026-12-04T16:10:00.748055+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -9754,9 +9762,9 @@
       "publisher_account": "google",
       "repository_url": "https://github.com/google/skills",
       "default_branch": "main",
-      "commit_sha": "603dd1798b94a7baab1c7b65cd214d9857ed6498",
-      "tree_sha": "e319e54fb2d3dc879843e271a6995fa7e1c26c83",
-      "checked_at": "2026-12-03T09:16:30.777446+00:00",
+      "commit_sha": "acd8a238b9d6d6947432c7c14006ff5983695bd4",
+      "tree_sha": "f5c899c365053203a39e422ef0359adaea25cef0",
+      "checked_at": "2026-12-04T16:10:12.505774+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -9988,6 +9996,7 @@
         "skills/cloud/secops-hunt/SKILL.md",
         "skills/cloud/secops-investigate/SKILL.md",
         "skills/cloud/secops-logging-best-practices/SKILL.md",
+        "skills/cloud/secops-siem-data-architecture/SKILL.md",
         "skills/cloud/secops-triage/SKILL.md",
         "skills/cloud/servicehealth-incident-correlation/SKILL.md",
         "skills/cloud/spanner-basics/SKILL.md",
@@ -10007,50 +10016,50 @@
         {
           "path": "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f4f5b2daf83631bf0412f325a983120fc9eb04df",
-          "size_bytes": 6842,
+          "blob_sha": "fc71780967d951db40ffd3c0c77312b88a4c59d7",
+          "size_bytes": 6862,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md",
           "mode": "100644",
-          "blob_sha": "37e82a3a27822ecd4f495e5e51392c6563d40f92",
-          "size_bytes": 15594,
+          "blob_sha": "26439e2aa8613ca816ad6ee900cf952426edddf6",
+          "size_bytes": 15614,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6d66726176d149f5fbd204d13f74861cf2f4f58a",
-          "size_bytes": 12769,
+          "blob_sha": "f024d49fd808bde2d74ddedbcf40e474cb908c18",
+          "size_bytes": 12789,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md",
           "mode": "100644",
-          "blob_sha": "220c46438dd314f753ff6650ce08cde07b835b63",
-          "size_bytes": 13098,
+          "blob_sha": "ddb72d312b4f31c7e56bb56d0ec6751d6babd583",
+          "size_bytes": 13118,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
           "mode": "100644",
-          "blob_sha": "123a151f2ad4b4acc08e0814cbb12a1abeb50f55",
-          "size_bytes": 8384,
+          "blob_sha": "aae7314082491b23a859c7e324b721c7eeed747b",
+          "size_bytes": 8404,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f4f5b2daf83631bf0412f325a983120fc9eb04df",
-          "size_bytes": 6842,
+          "blob_sha": "fc71780967d951db40ffd3c0c77312b88a4c59d7",
+          "size_bytes": 6862,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f4f5b2daf83631bf0412f325a983120fc9eb04df",
-          "size_bytes": 6842,
+          "blob_sha": "fc71780967d951db40ffd3c0c77312b88a4c59d7",
+          "size_bytes": 6862,
           "classification": "skill_path_candidate"
         },
         {
@@ -10182,36 +10191,36 @@
         {
           "path": "skills/cloud/agent-platform-access-audit/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2faaa3c2de61c30947154cd0c83e25f9a7f1f559",
-          "size_bytes": 12218,
+          "blob_sha": "fe32a2f1eb9e5b0ff6089747005fa03123f7174b",
+          "size_bytes": 12238,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/agent-platform-agent-registry/SKILL.md",
           "mode": "100644",
-          "blob_sha": "cb592bcb6091a859c32597239012649a834a9b6f",
-          "size_bytes": 34075,
+          "blob_sha": "e21011791d1c9d73b00f43bbba2bcf166a81a8d6",
+          "size_bytes": 34095,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/agent-platform-alert-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d98e6335e2ac982ee81ddeeb01052cd663b01497",
-          "size_bytes": 17179,
+          "blob_sha": "de2434eb8f0688d9b401a819189e6fc0c1ea9ff2",
+          "size_bytes": 17199,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/agent-platform-architecture/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e1b040bd9ebe1102a1d1d2a7540c55bb3bd2fc93",
-          "size_bytes": 14894,
+          "blob_sha": "70ae6788e1a9db08eee28f41ca67a1deb622f055",
+          "size_bytes": 14914,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/agent-platform-autorater-customization/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b564fdde23b465fccc71a1e0cec448fd99cccb20",
-          "size_bytes": 14529,
+          "blob_sha": "8dea074ef65b71ac133814d9566e0eadbad8016b",
+          "size_bytes": 14549,
           "classification": "skill_path_candidate"
         },
         {
@@ -10245,8 +10254,8 @@
         {
           "path": "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5db806e49eeaebda80392af76741ff638d71cea4",
-          "size_bytes": 14492,
+          "blob_sha": "918e7cb5eb38f12989a8892a0d0de6711308e962",
+          "size_bytes": 14512,
           "classification": "skill_path_candidate"
         },
         {
@@ -10273,15 +10282,15 @@
         {
           "path": "skills/cloud/agent-platform-skill-registry/SKILL.md",
           "mode": "100644",
-          "blob_sha": "adbc49ace8e58653cadc3a182f372617f81d479a",
-          "size_bytes": 2796,
+          "blob_sha": "d6b1460f3918f94f1c991cc85402823ac32e142f",
+          "size_bytes": 2816,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/agent-platform-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "526d4b499a129c42f051cb5281e6f5e4c32c3237",
-          "size_bytes": 26792,
+          "blob_sha": "f181d708683df3c4067663308f9915616a93fa41",
+          "size_bytes": 26812,
           "classification": "skill_path_candidate"
         },
         {
@@ -10301,43 +10310,43 @@
         {
           "path": "skills/cloud/alloydb-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "339d2068d6f2c447622fb5a99c173a1b9ae47146",
-          "size_bytes": 7371,
+          "blob_sha": "621f3556b1b0ef22778dde4a0e7e9e73d671a2e1",
+          "size_bytes": 7391,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/api-gateway-backend-security-and-rate-limiting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "274acb4c7bea52bed9e2fe8c62e36de588c40d64",
-          "size_bytes": 15610,
+          "blob_sha": "531c4239c66a4ea87366b44db644cca7500d1bf0",
+          "size_bytes": 15630,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/api-gateway-mcp-server/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0b01e61f2abd1b96805de0ac3061e438cad0b2e0",
-          "size_bytes": 20158,
+          "blob_sha": "6c37d1db1b6aa8fc5f908dd6c0598a25fe239b71",
+          "size_bytes": 20178,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a256aaf6d830499ed992da0286ca70a079b9a218",
-          "size_bytes": 18681,
+          "blob_sha": "964fc9cb822c7550d8a165de4958c5a30c7b3985",
+          "size_bytes": 18701,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/api-gateway-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f65e0d386dd625f66c9af654e78ffdc425daa0a7",
-          "size_bytes": 20581,
+          "blob_sha": "168ece549f8e5b2c541bbe3b01ac48d96d5cc521",
+          "size_bytes": 20601,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/apigee-agent-gateway-governance/SKILL.md",
           "mode": "100644",
-          "blob_sha": "3173a2af10618213c0cdcb10504332ad9e9a06cc",
-          "size_bytes": 26755,
+          "blob_sha": "07caa9a9df13340c5b1520e1ccf4e53d61148a4a",
+          "size_bytes": 26775,
           "classification": "skill_path_candidate"
         },
         {
@@ -10350,50 +10359,50 @@
         {
           "path": "skills/cloud/application-integration-authoring/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5a91926e6a148654c19f7b7609b524e19a918711",
-          "size_bytes": 34511,
+          "blob_sha": "9f8f93e34a959315ac5611eb14d16ee519060b9f",
+          "size_bytes": 34531,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/application-integration-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a811ac9797b9f86f49b3b37c391e5e1296d03ba4",
-          "size_bytes": 23167,
+          "blob_sha": "4b6876c6906647cff046587adb32347fad8e8a0f",
+          "size_bytes": 23187,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/application-integration-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f089c8323757370f254ef9d84b70c40db7b1c141",
-          "size_bytes": 24229,
+          "blob_sha": "f4da1c871b0b9a943a42c1e3dc316391dd8480de",
+          "size_bytes": 24249,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/assured-workloads-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6fa5f0ed12ea331e56245fbeb6b54b90aa00b2cd",
-          "size_bytes": 19414,
+          "blob_sha": "403de092c5f149a3e3d29474b6b5b2df35bf38a9",
+          "size_bytes": 19434,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/assuredworkloads-environment-assessor/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bcb986d5aef66452f4cb57639216a37812075260",
-          "size_bytes": 29021,
+          "blob_sha": "5cda1c4c05110223b110a81556007dc387ad0413",
+          "size_bytes": 29041,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/assuredworkloads-frameworks-author/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2fa9f9299dcd077917a6bf8e0aa7c2408fb18ed3",
-          "size_bytes": 12118,
+          "blob_sha": "fdbe45dac99b2cf904af0bcf745a0e69efdba372",
+          "size_bytes": 12138,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/assuredworkloads-frameworks-navigator/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0c34d8aa552eadb9792edfeda83ee8fe546200c4",
-          "size_bytes": 23748,
+          "blob_sha": "e6a2b9efbc21eda2b9f1c3b365b53cc4f627cc98",
+          "size_bytes": 23768,
           "classification": "skill_path_candidate"
         },
         {
@@ -10406,15 +10415,15 @@
         {
           "path": "skills/cloud/bigquery-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8ff9c66f44d1941c2f0e6c37c9377293a4890c9c",
-          "size_bytes": 3452,
+          "blob_sha": "1b81c3cbb772c17d5279029cd5aadcc04b1ea343",
+          "size_bytes": 3472,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/bigquery-bigframes/SKILL.md",
           "mode": "100755",
-          "blob_sha": "2578a3800e75b58aa7a23cbb7462285a9be0ce31",
-          "size_bytes": 5497,
+          "blob_sha": "3b8e0c58de54baef20ef7d927fab138016db4869",
+          "size_bytes": 5517,
           "classification": "skill_path_candidate"
         },
         {
@@ -10476,260 +10485,260 @@
         {
           "path": "skills/cloud/bigquery-udfs/SKILL.md",
           "mode": "100644",
-          "blob_sha": "67cad59e3cc9ca333bdc2a7302ade0ee6d601507",
-          "size_bytes": 19289,
+          "blob_sha": "b3360b789da77a87c0cbb09546a9f3efe9de1760",
+          "size_bytes": 19309,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/bigtable-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b86f082912bc885d97d87c0f82fb5404fc31f9a3",
-          "size_bytes": 5589,
+          "blob_sha": "9ba72a114b522a4e868bb25ec31859521dc045b2",
+          "size_bytes": 5609,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-armor-crs-rule-upgrader/SKILL.md",
           "mode": "100644",
-          "blob_sha": "29bba3b3d9b28385e040be093649592ab5c88618",
-          "size_bytes": 20775,
+          "blob_sha": "acab068ce66298122807e62440fecb57753f8e40",
+          "size_bytes": 20795,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-build-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "db097807c64ad580c80ff2aa63b072968aa36ac1",
-          "size_bytes": 8603,
+          "blob_sha": "a8c3a99a59e114c52e0e212395f6ff6ff0f63108",
+          "size_bytes": 8623,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-databases-onboarding/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d73ce7ffcccaec906a9a087ff53bc40e847a1879",
-          "size_bytes": 7099,
+          "blob_sha": "a2ef4aa6825f4b2f7396e2550cc1e92fef4f2675",
+          "size_bytes": 7119,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-logging-configuration-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2b28c5e70eab5ea75b36a3d22b2040271406b5f2",
-          "size_bytes": 14329,
+          "blob_sha": "ffcc3f804c3aa1f80313a71fbcb5bea9ab035053",
+          "size_bytes": 14349,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-logging-cross-project-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b7a6c0297a394c7840e89ddd37d27dcec4dbe041",
-          "size_bytes": 19556,
+          "blob_sha": "0e044cbdc0dd277a3efd82b296087ac7a4be07cf",
+          "size_bytes": 19576,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-logging-finops/SKILL.md",
           "mode": "100644",
-          "blob_sha": "32edf68bb0123f669f8361a83c990ca8bd179093",
-          "size_bytes": 20065,
+          "blob_sha": "b9782c4b48fc947cb1447961bfe73caab374278f",
+          "size_bytes": 20085,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-logging-query-generation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0038ab27725bc0bf82793c38663cba1399b94426",
-          "size_bytes": 8145,
+          "blob_sha": "5db682300c0050a3c9f9e6c4b66c17fec6839a59",
+          "size_bytes": 8165,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-alert-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "eeb47e570d5c76913b096fce3f8894f7f3a23837",
-          "size_bytes": 11314,
+          "blob_sha": "8de7aa56e80d3cdc6feb6b7df367add4ffcbfb08",
+          "size_bytes": 11334,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-chart-generation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "04aa725a0d5ee5f51b22e1069251109f256bbb6b",
-          "size_bytes": 11148,
+          "blob_sha": "a7c9876ea59a787b48a7a7e6fb0582553c676578",
+          "size_bytes": 11168,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-list-time-series-request/SKILL.md",
           "mode": "100644",
-          "blob_sha": "de8c6048142839eed2e913cb6e50c262c577da51",
-          "size_bytes": 11692,
+          "blob_sha": "dad9c71c2fa1929148485c83b5b03c08c0d8d392",
+          "size_bytes": 11712,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-metric-selection/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2acf2bd296e42ff8647ee4664eca44012755c6da",
-          "size_bytes": 10120,
+          "blob_sha": "7c3b4eccd5f58225821b7e01dcd80b6ffd140e6d",
+          "size_bytes": 10140,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-notification-channels-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8e022d2c64f9e525684b9c1f15200ee736b4e21b",
-          "size_bytes": 15542,
+          "blob_sha": "acf2f8e1fe2d5490c2579ea7334b97107ec4c3c5",
+          "size_bytes": 15562,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-monitoring-promql-query/SKILL.md",
           "mode": "100644",
-          "blob_sha": "21a28e7c5c3e3a8688faff404bb41206dbcaf802",
-          "size_bytes": 10806,
+          "blob_sha": "ec19274fb2105472c1bea39883e656afda3a5d61",
+          "size_bytes": 10826,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-network-insights/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ce9e724d136164836c9b978c42db919d50afb3c6",
-          "size_bytes": 28433,
+          "blob_sha": "c88b37047df279636d729cd8f9f38b9f4e085727",
+          "size_bytes": 28810,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-operator-admin-setup/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8467617b0cf1bf77602a33839d564da220eb9e7e",
-          "size_bytes": 19532,
+          "blob_sha": "719fd6f03b389ac7222b1aa89fed9ce41509f2a5",
+          "size_bytes": 19671,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-operator-setup/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7004ec21a230063a5cc7868fcdebb2c975b2685c",
-          "size_bytes": 19732,
+          "blob_sha": "e056745242faf5b45133b6e4b1fd580292bf1226",
+          "size_bytes": 21901,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-operator-share-context/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d4dd6a259342039ecf9c450eb6890144e80fbdbd",
-          "size_bytes": 6661,
+          "blob_sha": "872c3e9d439bae877faec1859064dd01d9ab7165",
+          "size_bytes": 7624,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-operator/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bd26e31ae4ea935e51a7ab31169aff57c93c28f1",
-          "size_bytes": 31242,
+          "blob_sha": "ceafb8e6a949e84cf871ef66a2cf1967f3c7d861",
+          "size_bytes": 33516,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-run-alert-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e86ae046612b19961a0b449221601ef9384dd425",
-          "size_bytes": 7449,
+          "blob_sha": "da2784092b963c35cd6839d3cd2cf2220708a19b",
+          "size_bytes": 7469,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-run-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "3f037f4c2608cbe97d568557c1b343ad6f1499e8",
-          "size_bytes": 16308,
+          "blob_sha": "323bf499287f4f105021d0674fec2dc1eca5ef7a",
+          "size_bytes": 13360,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-sql-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2ed249f9064ebf7e43eb1763d5898814e3761f42",
-          "size_bytes": 4357,
+          "blob_sha": "4379339b99ea8e564f09d949d0a92dc90669ade6",
+          "size_bytes": 4377,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/cloud-trace-querying/SKILL.md",
           "mode": "100644",
-          "blob_sha": "9766a7b135b4fa58635d9e4c82f15c2ba9886a3c",
-          "size_bytes": 7328,
+          "blob_sha": "137608117c0cdaff40e2d6f528f99fc6e765129e",
+          "size_bytes": 7348,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-future-reservations/SKILL.md",
           "mode": "100644",
-          "blob_sha": "acd6897fdce4ecec5adb85e9babf0ffb7a482408",
-          "size_bytes": 18577,
+          "blob_sha": "d88ac7700f9bf60e161290b9889de0956552ef04",
+          "size_bytes": 18597,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-host-events-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4189bc192914c6de155674545df5df2bda444d2c",
-          "size_bytes": 25433,
+          "blob_sha": "391caeb6a8ee7e76673da31316fe79790ecce90e",
+          "size_bytes": 25453,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-mig-autoscaling-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "205171eb3e98350f110359459d8bc4e1b6975876",
-          "size_bytes": 28347,
+          "blob_sha": "d5392c0c0cf1e77fcfdb3f649d6554cf048b085f",
+          "size_bytes": 28367,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-on-demand-reservations/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0ba3e6557c7360a200448a029130ab664a58a591",
-          "size_bytes": 15616,
+          "blob_sha": "fb62b615d870ac801c34460c62c05166a2f6648b",
+          "size_bytes": 15636,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-resource-availability-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ae4971e73b9c6ec7ab6888c1635e2c309331b1e7",
-          "size_bytes": 26244,
+          "blob_sha": "5b7808b5e50ae2cf2b18228e32d5e9531679fb32",
+          "size_bytes": 26264,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-spot-capacity-advice/SKILL.md",
           "mode": "100644",
-          "blob_sha": "c756e8614df874678d232a9401bd6220cbdfb1e7",
-          "size_bytes": 11410,
+          "blob_sha": "92cdadb81dbba5af0d9e8b10a8ea65cbdfcd3edf",
+          "size_bytes": 11430,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/compute-vm-creation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0ab0d544fcb2f7c8254b6d523e43d71047438789",
-          "size_bytes": 34121,
+          "blob_sha": "b321192b8e937d352d6c9ce8d7849ddcc2be4e3b",
+          "size_bytes": 34141,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8c4b887e4904299dc83d875b24bea41ca2d4c8e8",
-          "size_bytes": 7178,
+          "blob_sha": "35144e66691eb18ff7489164a5cf0eaed1d4aedb",
+          "size_bytes": 7198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/datalineage-summary/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7ea6e442e3d8fb912fc443121092b4338509b7fa",
-          "size_bytes": 7261,
+          "blob_sha": "7ad78420875024b5841f1932462d4cc19874561d",
+          "size_bytes": 7281,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/dbt-sf-to-bq-translator/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6176782456516dda567ced7b12418eea326221ad",
-          "size_bytes": 15586,
+          "blob_sha": "46de922fc28d1c2a1e8668e780d824c2e5ec6b33",
+          "size_bytes": 15606,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/detection-engineering-coverage-evaluation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a9ad292394c6e7a7fd790ebaba08b9cc1fed247a",
-          "size_bytes": 13309,
+          "blob_sha": "4742a1750465073b017f606b326b2ffa6d5e63c8",
+          "size_bytes": 13329,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/developer-device-platform-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "296b5ca4b9754a6928484cb56147d9bf40b63aa9",
-          "size_bytes": 10543,
+          "blob_sha": "bae0446af4f6009ac9c4c38e9b59cf2b1dd1b28c",
+          "size_bytes": 10563,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/developer-device-platform-device-run/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7380815a052d13580d32ed3fd448d6563626838d",
-          "size_bytes": 11465,
+          "blob_sha": "865d7b78d3a92c35ff47fca9c13764f3cf626d64",
+          "size_bytes": 11485,
           "classification": "skill_path_candidate"
         },
         {
@@ -10763,575 +10772,575 @@
         {
           "path": "skills/cloud/firebase-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6b4d039d4eb2934c64b71857f2ceb476a2ff5aa9",
-          "size_bytes": 7750,
+          "blob_sha": "5ccda3fca99cef47cc87e157f91ea6e69ea7b652",
+          "size_bytes": 7770,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gcloud/SKILL.md",
           "mode": "100644",
-          "blob_sha": "37e82a3a27822ecd4f495e5e51392c6563d40f92",
-          "size_bytes": 15594,
+          "blob_sha": "26439e2aa8613ca816ad6ee900cf952426edddf6",
+          "size_bytes": 15614,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gemini-agents-api/SKILL.md",
           "mode": "100644",
-          "blob_sha": "19655c47c2626bbea52add305325ca1b1aba4e72",
-          "size_bytes": 13206,
+          "blob_sha": "6e9c9470e176e6115d941b1ddbfcf796fdfaf2ac",
+          "size_bytes": 13226,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gemini-api/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4eb723664ee856a878241aa8d8dffbda21785094",
-          "size_bytes": 8471,
+          "blob_sha": "eb8cd514fd40ffda0ca30559560a87e6d348c67c",
+          "size_bytes": 8491,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gemini-interactions-api/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0d1877e517221f7407ffe059d34ebfd8f2567f53",
-          "size_bytes": 17141,
+          "blob_sha": "70586f8d6d1c74c848df19e09c3af32e0430677b",
+          "size_bytes": 13054,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gemini-live-api/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e8340436b254def7525e46b0845e47c404aee56a",
-          "size_bytes": 27570,
+          "blob_sha": "b113f96a070796c800840d1449c2619a84edea15",
+          "size_bytes": 27590,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-handle-disruption-gpu-tpu/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b53a4ee13f1f139e7c9d253e112f2c45060d36d9",
-          "size_bytes": 7025,
+          "blob_sha": "bd8744e118c9ca22ec59c21de44d7d8eb03ab6fa",
+          "size_bytes": 7024,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-jobset-interruption/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6d8a49e436b30e9f57a446afcea6e7d800c32807",
-          "size_bytes": 11535,
+          "blob_sha": "e6ee78e05e48fdd7dbfc351c336fad63fec7372f",
+          "size_bytes": 11555,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-node-unresponsive-timeout/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d35b2544a91974bad7d64b12ac2df56279030b89",
-          "size_bytes": 13233,
+          "blob_sha": "1aeebf8302861f2345f43a943f7941ef95eb35bb",
+          "size_bytes": 13253,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f6df7e5aea576496a00e96ee74bd16b96c45a49",
-          "size_bytes": 8341,
+          "blob_sha": "28250a434d1857a2188988e79457ce27942689f8",
+          "size_bytes": 8361,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d8afdc7b178b8a74d439545b0c2d715491bb8ca0",
-          "size_bytes": 7933,
+          "blob_sha": "d9bf9d989ad804c9959b3f35c09eed8944bcdaf2",
+          "size_bytes": 7932,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-mxla-hang/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b8419d51305921b57560f2ddc6b2f0c252956055",
-          "size_bytes": 15303,
+          "blob_sha": "f35d56c64b798b4ed5e4d0b854a418b4f1f2b467",
+          "size_bytes": 15313,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-partition-overlap/SKILL.md",
           "mode": "100644",
-          "blob_sha": "044733a10fbedd109906bcfa952cc906a3bb2822",
-          "size_bytes": 19927,
+          "blob_sha": "22a9b9805a8cbc0010dfa933ba85e8161563a0e9",
+          "size_bytes": 19947,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-performance-degradation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "25959bf77cc836a540735082e6760cc903cf5925",
-          "size_bytes": 14429,
+          "blob_sha": "e456fbf8df883c90580f6c1db247f11a16438fbf",
+          "size_bytes": 14439,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-reservation-stockout/SKILL.md",
           "mode": "100644",
-          "blob_sha": "04a8afa015d6bbec1bab909448d6a7a1eb5f225c",
-          "size_bytes": 17625,
+          "blob_sha": "d3cea42cd06b78a925973df0236c2520633666ce",
+          "size_bytes": 17645,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-slice-mig-stuck-updating/SKILL.md",
           "mode": "100644",
-          "blob_sha": "da5875af1fc42d2472d0a6dbb5a128320cba475a",
-          "size_bytes": 15812,
+          "blob_sha": "e6586e9ae336f3438318c6c4692ef1be5e9f0f5d",
+          "size_bytes": 15832,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8ef5fe109ac4bddb2e7e87f32e026c2bac3f5b15",
-          "size_bytes": 6852,
+          "blob_sha": "a0088580feea52c735ddc31bbda3783057861607",
+          "size_bytes": 6851,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-ai-troubleshooting-tpu-vm-repair-stuck/SKILL.md",
           "mode": "100644",
-          "blob_sha": "3d8837c3d27cee5f351f6dbe7a16644ef68f934a",
-          "size_bytes": 24232,
+          "blob_sha": "865db5c1c3e9b543dc292043f34d292133928597",
+          "size_bytes": 24252,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-alert-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f35179e45143fdde1e15e6aee15fa5d1d97676b7",
-          "size_bytes": 21661,
+          "blob_sha": "343e933a753b0dbefab75baf8141a2b7c912139f",
+          "size_bytes": 21681,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-app-onboarding/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e24b54f85df5fd98f6268c405813f409b6c65574",
-          "size_bytes": 6062,
+          "blob_sha": "b8710793ef0423d7d51aaf03b5761cf4b1c722e0",
+          "size_bytes": 6082,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-backup-dr/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5bb0914e3b1bea00978facd40f5bdbec780cdd3e",
-          "size_bytes": 8395,
+          "blob_sha": "655477428463b88c6ed6479360727ed7258ea960",
+          "size_bytes": 8415,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "81d1af24aa830fd3b1e9ad49a6a1dc6a05c78331",
-          "size_bytes": 4421,
+          "blob_sha": "47e4d0c0c2cddd4463b80ba4036a96cbc4392979",
+          "size_bytes": 4441,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-batch-hpc/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6631c077bb2cebace48cc17852aa193c8a306507",
-          "size_bytes": 6128,
+          "blob_sha": "72c8ef1e861695117f2237d339d5bd7f16e41e87",
+          "size_bytes": 6148,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-capacity-triage/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bb58c35ed52a27cb8019352a92b43781a7fd9272",
-          "size_bytes": 58919,
+          "blob_sha": "748780ac7ee18ba830d899c2eba7fc479f8bb4d2",
+          "size_bytes": 28297,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-cluster-autoscaler/SKILL.md",
           "mode": "100644",
-          "blob_sha": "45afe332452945ffbe914c03fbb6eac3c9f5da99",
-          "size_bytes": 12576,
+          "blob_sha": "90b19735454b8ed8863991db55a8a1c5f626a69f",
+          "size_bytes": 19448,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-cluster-creation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "39c13f71f84e87b3e958901c6a1aaec680e2ba70",
-          "size_bytes": 13156,
+          "blob_sha": "a7eed8665a50a1cae96878532569a1fc282c8a70",
+          "size_bytes": 13176,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-compute-classes/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a2cfb0c02ffcd7419b051eaba2ce5f44429c0e3c",
-          "size_bytes": 48835,
+          "blob_sha": "b2262004bd0e817f0025e5e6e9641b61ea131353",
+          "size_bytes": 48855,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-cost-analysis/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5325b3defd7531111d152c60a630b9b73459aef4",
-          "size_bytes": 6408,
+          "blob_sha": "98756b512db77b102de340090fa48386040cb186",
+          "size_bytes": 6428,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-cost-optimization/SKILL.md",
           "mode": "100644",
-          "blob_sha": "60139e0be658b99fce29eccbc2afaa0eadcd4806",
-          "size_bytes": 8787,
+          "blob_sha": "cd43b049ab2aa8b0e5d535ff7b42b23b049cb9cf",
+          "size_bytes": 8807,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-custom-golden-image-discovery/SKILL.md",
           "mode": "100644",
-          "blob_sha": "73d79448e1c13fd80c825037df5c0434bf283ba2",
-          "size_bytes": 4452,
+          "blob_sha": "2e11161b58d9674331153fad34d31168ebf3d217",
+          "size_bytes": 4472,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-golden-path/SKILL.md",
           "mode": "100644",
-          "blob_sha": "217a6eab4a55956809e0d4bee3d9abc869c8ab05",
-          "size_bytes": 9001,
+          "blob_sha": "cd14c76e7b46e77f78e3aaada436961f18b61f16",
+          "size_bytes": 9021,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-inference/SKILL.md",
           "mode": "100644",
-          "blob_sha": "711b1b83646cd9f6abf7313429f2d7eaf7e35591",
-          "size_bytes": 8398,
+          "blob_sha": "69dd67abce637c28f63b651907edc0212c2b6cc0",
+          "size_bytes": 8418,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-kueue-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b1d778fd0595c28e6e954e91f4dfbe1f2e92f4db",
-          "size_bytes": 28278,
+          "blob_sha": "cdf5e8cd354f98c1774dfb3f83d2f4c6ef15b9db",
+          "size_bytes": 28298,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-manifest-generation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2e3a3f26c113cab625d5e369f41abc404c75bed0",
-          "size_bytes": 12824,
+          "blob_sha": "2d68206e65b2bfd1dc8f50e23d98ed34804e826b",
+          "size_bytes": 12844,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-multitenancy/SKILL.md",
           "mode": "100644",
-          "blob_sha": "93d4866d8ad4f904f7b7342789b258de3744affe",
-          "size_bytes": 5877,
+          "blob_sha": "77fe6f4523a120d67ce7f72f4f55f72d5c4e8029",
+          "size_bytes": 5897,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-networking/SKILL.md",
           "mode": "100644",
-          "blob_sha": "57b2cd5a4d97c5a4884d4f45efb5a044f07ba7c2",
-          "size_bytes": 6400,
+          "blob_sha": "fe190e910f75056aac64ceab7bff6742d264e42c",
+          "size_bytes": 6420,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-node-notready/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f44e893560f7b3efc4f498c8b8df787c936b5861",
-          "size_bytes": 12254,
+          "blob_sha": "a4f555d19facca727d77bbda1c6c555b0dfb3e1e",
+          "size_bytes": 12274,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-observability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "cbb216d684c1fb50d53285042e12c071882b2858",
-          "size_bytes": 13606,
+          "blob_sha": "f3a0e59ab31ecb44249ca3c242916a81ee6496ac",
+          "size_bytes": 13626,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-platform-security/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8de1630c2bfeb5c3ee6027079a8a676fab2a9bc7",
-          "size_bytes": 10508,
+          "blob_sha": "0de9436b27d6afd98d8143bf40f6c1788125b1bf",
+          "size_bytes": 10528,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-productionize/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7707f55199913a803035dd43a997117d174e7c26",
-          "size_bytes": 7852,
+          "blob_sha": "a80e9b5a1d9de6a74c85ef697e91a200daf85ea4",
+          "size_bytes": 7872,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-reliability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "9ccf63ab3f75de714280aebacdfaaed32f1d6aca",
-          "size_bytes": 7631,
+          "blob_sha": "1620ab87358b2783e313c36c9b246ca19d2d257e",
+          "size_bytes": 7651,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-service-networking/SKILL.md",
           "mode": "100644",
-          "blob_sha": "fdf05cdb6683a8ecc413a18b738b2b0de0935334",
-          "size_bytes": 12047,
+          "blob_sha": "1030671c54c9507b86e2cbf0a24c88a4ce565e10",
+          "size_bytes": 12067,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-statefulset-without-probes/SKILL.md",
           "mode": "100644",
-          "blob_sha": "cde8f9436fa0db55e042e2ca37d8d0190d473cf4",
-          "size_bytes": 28938,
+          "blob_sha": "7f8f74c0c8733e1eac19790e5166a6fcf7a11cf6",
+          "size_bytes": 28958,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-storage-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1abf90401aab4d2427abfc3576e85e6c112171e0",
-          "size_bytes": 14477,
+          "blob_sha": "0cd1e04b822a415472999f18180e1e8b0f193045",
+          "size_bytes": 14497,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-storage/SKILL.md",
           "mode": "100644",
-          "blob_sha": "cb4554588e162eaf8ae461efd503a90de495f54c",
-          "size_bytes": 7453,
+          "blob_sha": "531979220fc32460273330230d952a45a801e86c",
+          "size_bytes": 7473,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-unprotected-statefulset/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1fba99acd6e0b8e2deb5f28ae324684917709cc2",
-          "size_bytes": 34027,
+          "blob_sha": "36465df652c7a82b2e394ade290ef60fb4793e9e",
+          "size_bytes": 34047,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-upgrades/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5a65f4fb73a99c5692926b3e123c0bd07f7362c1",
-          "size_bytes": 21559,
+          "blob_sha": "882f9d65a37f9eeaf2652b4170415affb209b0e7",
+          "size_bytes": 21579,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-workload-identity/SKILL.md",
           "mode": "100644",
-          "blob_sha": "33b1764fd0fa7e1a3557d5094db7955a476b0028",
-          "size_bytes": 18294,
+          "blob_sha": "603bd23793df77cd599bc99719f761944ed86c7d",
+          "size_bytes": 18314,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-workload-scaling-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7ce8be10dce7c37aa90ab5c4c2f5ca3b6a3d86ef",
-          "size_bytes": 17952,
+          "blob_sha": "b093233993399b9a373a9c09a4cc462f57ea75bb",
+          "size_bytes": 17972,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-workload-scaling/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1b62b08c27b89b89e9cbc20ff6a1c55755b7a9e2",
-          "size_bytes": 5458,
+          "blob_sha": "b93b13f33179a5928b9f1ab9c8982f8fdfd2ac06",
+          "size_bytes": 5478,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-workload-security/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5f1e1fec285e053849975029215dae57fd7f7fe1",
-          "size_bytes": 8344,
+          "blob_sha": "f0f071be4b5e56bb6b557952f9500a6171cb0893",
+          "size_bytes": 8364,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/gke-workload-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7e7258a428a454e52ea234833afbdfc61b0e3a31",
-          "size_bytes": 18709,
+          "blob_sha": "4f0525a5b58afcfd9f7038fa8089d87f7e9731e9",
+          "size_bytes": 18729,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-agents-cli-onboarding/SKILL.md",
           "mode": "100644",
-          "blob_sha": "880df50f8f5289b6005cf05fcb1382854a4a769a",
-          "size_bytes": 6032,
+          "blob_sha": "623535909f2139e3b4dbf3291d995311713da360",
+          "size_bytes": 6052,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cicd-deploy/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7f69a70e37e98c4084a6e8847b0063e6df4f92c2",
-          "size_bytes": 29484,
+          "blob_sha": "f34ca5293c3c393357c6199d0b11ae71f901fcfb",
+          "size_bytes": 29504,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cicd-pipeline-design/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f3057e86fd665ab027b4050ca364ff26e08b01bc",
-          "size_bytes": 10865,
+          "blob_sha": "74d5f6b2e5e6c3e1f8fe18098587bb9a0e070102",
+          "size_bytes": 10885,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cicd-release-orchestration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a64dc9e282271b00074ec47e7d568545ee244b5f",
-          "size_bytes": 16668,
+          "blob_sha": "498cf25470d6a2f076acc6a41c603a3f8a23cc29",
+          "size_bytes": 16688,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cicd-terraform/SKILL.md",
           "mode": "100644",
-          "blob_sha": "65e145f1179cbde8c235c042319c9682aad80c89",
-          "size_bytes": 12905,
+          "blob_sha": "f0058bf22da5459970acb9609d6b0cf9c574b1db",
+          "size_bytes": 12925,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-filestore-auditing/SKILL.md",
           "mode": "100644",
-          "blob_sha": "667ec561c98cce631cb8ef0b092df1e02777374d",
-          "size_bytes": 15751,
+          "blob_sha": "bb320452e46adb4b65ec70827793f3911e8e8c05",
+          "size_bytes": 15771,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-filestore-autoscale/SKILL.md",
           "mode": "100644",
-          "blob_sha": "c015d5f6f5009ae4dd44a3adea2d61e13ebddcb7",
-          "size_bytes": 13508,
+          "blob_sha": "8f61db79ff1dde17ebbc4a8274d051be0a6db5f4",
+          "size_bytes": 13528,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-filestore-log-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "568cccdd576e6606e23c1c2a2df7ecb840480a7c",
-          "size_bytes": 11413,
+          "blob_sha": "388acb701a690c8a52662a1b86b85e63b1d99528",
+          "size_bytes": 11433,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-filestore-nfs-browser/SKILL.md",
           "mode": "100644",
-          "blob_sha": "518dfe376133b014f1315bd81fe2a3034633d677",
-          "size_bytes": 12695,
+          "blob_sha": "e86045a8de536121730b6b45aaf10bea02d63da0",
+          "size_bytes": 12715,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-global-frontend-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "70d79ab63c80f4da249e726daec19993daff914e",
-          "size_bytes": 10991,
+          "blob_sha": "850da83b1e6cea9f8fd5f4ca4b901629ba382f8e",
+          "size_bytes": 11011,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-networking-observability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b767597014fedfe8a3b7e3f7fdc7557f0019bd73",
-          "size_bytes": 7148,
+          "blob_sha": "0edb2c053e1675b15db2bc4f47181ae824ac2002",
+          "size_bytes": 7168,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-recipe-auth/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6d66726176d149f5fbd204d13f74861cf2f4f58a",
-          "size_bytes": 12769,
+          "blob_sha": "f024d49fd808bde2d74ddedbcf40e474cb908c18",
+          "size_bytes": 12789,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-recipe-foundation-builder/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4c21d1d36df69105cec2bb36fdf3db7b55b6c83f",
-          "size_bytes": 19759,
+          "blob_sha": "5d203d476ffcd08810eb8aabc4ecbc30adef3b4e",
+          "size_bytes": 19779,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-recipe-onboarding/SKILL.md",
           "mode": "100644",
-          "blob_sha": "220c46438dd314f753ff6650ce08cde07b835b63",
-          "size_bytes": 13098,
+          "blob_sha": "ddb72d312b4f31c7e56bb56d0ec6751d6babd583",
+          "size_bytes": 13118,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-release-radar/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1628178d57222c47660a3cff33fd7fa2cfd6b9e6",
-          "size_bytes": 10570,
+          "blob_sha": "b157c57a88fd375f8e9c2c6865729a127d54d039",
+          "size_bytes": 10590,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-scc-query/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bb5fb6a33128af1c6ee85b16f3027bd21feb443e",
-          "size_bytes": 12386,
+          "blob_sha": "2b9a4dd124deab1e921a2ffbdbd1e54972d37f68",
+          "size_bytes": 12406,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-scc-remediation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f6d961e0c1c2801e5a907e2d5b137a74c02cd15f",
-          "size_bytes": 12355,
+          "blob_sha": "1fcf27eb36781e79fd9a68c6f129b5f9cffb6007",
+          "size_bytes": 12375,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-slo-alert-configuration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5444358b13cd96b0f3e0fecdcd86b8fb95bfc712",
-          "size_bytes": 12718,
+          "blob_sha": "57c66cf0f13b0507b2aa6a732a8c47a769592220",
+          "size_bytes": 12738,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-agentic-ai-bidirectional-streaming/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a79509c85b018feb2e386c62bc6f79c183feea18",
-          "size_bytes": 9398,
+          "blob_sha": "04373621d2a6840b8258cc2640accc907846b670",
+          "size_bytes": 9418,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-agentic-ai-borderless-data-lakehouse/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2acf215eae91504ffb588de325a11de1b1bc0e52",
-          "size_bytes": 10365,
+          "blob_sha": "8cc07a726221e75700b2c60552650fe91d02b8b0",
+          "size_bytes": 10385,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4aed26bd2a63cc8c120ffc3ecf68854f38292a27",
-          "size_bytes": 814,
+          "blob_sha": "ff8be6e029885f6dc3ef1b68c5f1a2f00df47347",
+          "size_bytes": 834,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog/SKILL.md",
           "mode": "100644",
-          "blob_sha": "75996202aa676a54e4182a317966675bb056b23e",
-          "size_bytes": 17703,
+          "blob_sha": "6df57066f35331035743cb4b87a293e201583557",
+          "size_bytes": 17723,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-architecture/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8ffa17107f3600006897ac781e7475d591bee94b",
-          "size_bytes": 14717,
+          "blob_sha": "dad026cb57a6d18da82d17578d3db4fcc7c51537",
+          "size_bytes": 14737,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-build-deploy-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "3072fb73cb6c39efcb86bac7962a91bbd8efc9ba",
-          "size_bytes": 14177,
+          "blob_sha": "880e2edd75b065c81a4f5240d6fcddb152e2bcac",
+          "size_bytes": 14197,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-event-driven-decoupling/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4bafc5d0e7d07a2203529c08c556588c2dfa6797",
-          "size_bytes": 17341,
+          "blob_sha": "c65cb60e8d1fd87148b1873edb6a0d2186e1f033",
+          "size_bytes": 17361,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-guided-gke-ai-migration/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d2471c8a1a70eee11573726ebcf03e3eebf973c4",
-          "size_bytes": 33349,
+          "blob_sha": "684de51e2750f12d32e97f8f0b67c2315a919ce0",
+          "size_bytes": 33369,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-hybrid-search-alloydb/SKILL.md",
           "mode": "100644",
-          "blob_sha": "eafc3da2bab0d2c6e7032fdbde7e708ae3521336",
-          "size_bytes": 16117,
+          "blob_sha": "0154bd35a4d7bafb9963c52569ddd5b56a2dd3f0",
+          "size_bytes": 16137,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-multi-agent-security/SKILL.md",
           "mode": "100644",
-          "blob_sha": "51df534198156822917bad50c2e308840038159d",
-          "size_bytes": 14961,
+          "blob_sha": "4bdec23acf32b711c6dfda204a280f52eba11291",
+          "size_bytes": 14981,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-n-tier-serverless-web-app/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f68d78927be7c5a6678d2524d1ecbf5449f906a4",
-          "size_bytes": 22103,
+          "blob_sha": "50b40be03fb4df42e569ec669ba8bac58f937bf3",
+          "size_bytes": 22123,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-solution-rag-enterprise-search-gke-sqldb/SKILL.md",
           "mode": "100644",
-          "blob_sha": "126c64f130b55472730e5f44386e2e1765442a9b",
-          "size_bytes": 16105,
+          "blob_sha": "71430dacdc69c4912c98d9fe0736c186cdd37489",
+          "size_bytes": 16125,
           "classification": "skill_path_candidate"
         },
         {
@@ -11365,246 +11374,253 @@
         {
           "path": "skills/cloud/google-cloud-waf-cost-optimization/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d4af3a498479a89580b8d3f4ea55b9f66def6380",
-          "size_bytes": 10767,
+          "blob_sha": "4acc670cf7b18f60b1c38c206648ac88e272bf76",
+          "size_bytes": 10787,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-waf-operational-excellence/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a01e245c3fd70082f10e82539ba4af7ac8b1af42",
-          "size_bytes": 9588,
+          "blob_sha": "54abda926408a3b89769ac5943731dc5de2e37d2",
+          "size_bytes": 9608,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-waf-performance-optimization/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2ddacad8dd3752e748ec778d575f28a27037541e",
-          "size_bytes": 7519,
+          "blob_sha": "4fcd21a44e4264e7662995768e69a7657eb7200c",
+          "size_bytes": 7539,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-waf-reliability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d47f9494a7e5d3465efcae447867d21895b5a916",
-          "size_bytes": 10133,
+          "blob_sha": "a695196d831054183402bbd417e4ba690239ac17",
+          "size_bytes": 10153,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-waf-security/SKILL.md",
           "mode": "100644",
-          "blob_sha": "84f417f7a5cc642476e8c41a582e874677cbfa4b",
-          "size_bytes": 18585,
+          "blob_sha": "c70d222fbe1219e9c9b2b3080bda3c7670f3f55b",
+          "size_bytes": 18605,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/google-cloud-waf-sustainability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ffc7cd2e8d630cbbb37178490a25d0ea01c39695",
-          "size_bytes": 13920,
+          "blob_sha": "29e2d27c504921f4c6eb5d2c832acc798e1ef274",
+          "size_bytes": 13940,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/iam-helper-for-policy-management/SKILL.md",
           "mode": "100644",
-          "blob_sha": "e5ce298a616b65494a73ba02d467a9b6992e287d",
-          "size_bytes": 5645,
+          "blob_sha": "c5c1eb89b1512b40f6457a9518ed7c54d27e257c",
+          "size_bytes": 5665,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/iam-helper-for-policy-simulator/SKILL.md",
           "mode": "100644",
-          "blob_sha": "065906c6187224a59a8e95b4991349cf837f574a",
-          "size_bytes": 6155,
+          "blob_sha": "8263a03c3e6aaa2e009309cc450c3f17be9c9f90",
+          "size_bytes": 6175,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/iam-helper-for-privileged-access-management/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b67a765e30e601c36a9249f3fb79a454b3d3f6de",
-          "size_bytes": 12864,
+          "blob_sha": "bf13847545157206945a2c8c033fbc8f42df6198",
+          "size_bytes": 12884,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/iam-helper-for-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "c73b63df2156360de1378fd965ffc62d03c571bf",
-          "size_bytes": 5575,
+          "blob_sha": "199ac391aea639cd0b51ecb1f16ede6c46679d96",
+          "size_bytes": 5595,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/iap-agent-platform-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "06a6db2b398edaf1e3a5d096683493bcffacb920",
-          "size_bytes": 14890,
+          "blob_sha": "2235cd23b40bec5b9c0a8a341bf96cf930ada0a2",
+          "size_bytes": 14910,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/managed-airflow-dag-authoring/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0a89c114d3e47f65addd053edc6a241cd271f1a0",
-          "size_bytes": 6303,
+          "blob_sha": "ffaf8391ed03dfd70afbd38f9fc216c67d8394db",
+          "size_bytes": 6323,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/managed-airflow-dag-troubleshooting/SKILL.md",
           "mode": "100644",
-          "blob_sha": "372bb04490071b7716086b14d4428efce716238c",
-          "size_bytes": 16785,
+          "blob_sha": "0bd80b905fef9a01a6756d48889185f5ca19c036",
+          "size_bytes": 16805,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/managed-airflow-migrations/SKILL.md",
           "mode": "100644",
-          "blob_sha": "64404b72656ec452cf92e4022ded2c8a19e6ec75",
-          "size_bytes": 12383,
+          "blob_sha": "5d6fd18fc5995d4bda74815c4f271c4ccf3b52db",
+          "size_bytes": 12403,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/managed-airflow-recommendations/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a0474085b91c7fd265998ebfe44dec6f32fd94e8",
-          "size_bytes": 9870,
+          "blob_sha": "0ae0017d1e9a7804ad0fbb70d4c7c4c27e8540bd",
+          "size_bytes": 9890,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/pathways-workload/SKILL.md",
           "mode": "100644",
-          "blob_sha": "dc0c3bf3ba07e396cbb04b765aec53491596571d",
-          "size_bytes": 26453,
+          "blob_sha": "b98c4eef96cc8242dac68c96f470afdf1cbc69e4",
+          "size_bytes": 26473,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-cases/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b49f2315daa8a17a52453958900c866f4580b692",
-          "size_bytes": 12981,
+          "blob_sha": "e83d3a99db72f038874f8405627adf3e085512c3",
+          "size_bytes": 13001,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-detection-engineering/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d0212a3f48c8e173d55a548ef3ba7a6fcaae39ce",
-          "size_bytes": 20710,
+          "blob_sha": "3cc40960afa3ca6e87fd6aae56f9065588c909de",
+          "size_bytes": 20730,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-hunt/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2c4a4c2fed92508d09f8bf2024436d61c926e522",
-          "size_bytes": 15258,
+          "blob_sha": "90686c9855d8f4f8c7aa0bdc8d62719b64958179",
+          "size_bytes": 15278,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-investigate/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5d664eb2e0d1ad2fee1de3f89dcb7c0febc13654",
-          "size_bytes": 18842,
+          "blob_sha": "90518952c34f14616403af824a65837160f1a231",
+          "size_bytes": 18862,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-logging-best-practices/SKILL.md",
           "mode": "100644",
-          "blob_sha": "9de3cdb0268a09f58dd6051c5000e106c6fe6ed6",
-          "size_bytes": 17400,
+          "blob_sha": "dc12b544d77fcba844541e74b712bd386d546e70",
+          "size_bytes": 17420,
+          "classification": "skill_path_candidate"
+        },
+        {
+          "path": "skills/cloud/secops-siem-data-architecture/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "7b6967b7c4162230c464c4d7aa978a7309889868",
+          "size_bytes": 19993,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/secops-triage/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ce11053d7533e3bad0de11e0f21d1717332647c0",
-          "size_bytes": 17665,
+          "blob_sha": "3fa3614e0ecd7d925a2961f3cdf409bfe81f6e2a",
+          "size_bytes": 17685,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/servicehealth-incident-correlation/SKILL.md",
           "mode": "100644",
-          "blob_sha": "488838ac90d7591d1cb8a6273a8d25b5f04ae6ef",
-          "size_bytes": 17710,
+          "blob_sha": "59ccdc4bb043ce84a49d17e3477f80f7bc8dcf30",
+          "size_bytes": 17730,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/spanner-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2ff3c5b28d19968982b1104eb40a8d92d3c8daa2",
-          "size_bytes": 3882,
+          "blob_sha": "0c839af0f3e595c6a26f84571451a3ef7e4ee9f6",
+          "size_bytes": 3902,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/spanner-graph-query-tuning/SKILL.md",
           "mode": "100644",
-          "blob_sha": "31ac7a44bd308b23fddd306507a6742a11f4f03b",
-          "size_bytes": 22747,
+          "blob_sha": "4e76e0efd1e9348818d4ad0a60b7b0de9f5039e8",
+          "size_bytes": 22767,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/spanner-graph-schema-best-practices/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7e0259c17db67563fd2d47ff933c2443b8118045",
-          "size_bytes": 30909,
+          "blob_sha": "825a1d992cc7e0d58f9999731da1444e44e8ea51",
+          "size_bytes": 30929,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/spanner-relational-to-graph/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d11bed736d8fe0ce4828955bd429b09b4d460325",
-          "size_bytes": 16306,
+          "blob_sha": "4c65c27b4e864eee59ca19b108b6fc0263ea8b6e",
+          "size_bytes": 16326,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/cloud/workload-manager-basics/SKILL.md",
           "mode": "100644",
-          "blob_sha": "003c667622170b7698f246ba0d0567b217282d43",
-          "size_bytes": 7405,
+          "blob_sha": "ed0424a1e949e5adc561895a55fc35038759d5fa",
+          "size_bytes": 7425,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/developers/finding-google-skills/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f4f5b2daf83631bf0412f325a983120fc9eb04df",
-          "size_bytes": 6842,
+          "blob_sha": "fc71780967d951db40ffd3c0c77312b88a4c59d7",
+          "size_bytes": 6862,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/developers/gerrit-code-review/SKILL.md",
           "mode": "100644",
-          "blob_sha": "084a1ffbce698550e2412dcfbb75ef1d0f875ca0",
-          "size_bytes": 17663,
+          "blob_sha": "b818bd890906370c5e21b7057ae0df3ac15dc22f",
+          "size_bytes": 17683,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/developers/migrate-to-rust/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8b51977ab7518e94013760ac3fb765af0d725354",
-          "size_bytes": 12536,
+          "blob_sha": "75735adf6231c321919c2261e13c3b3ff545fe07",
+          "size_bytes": 12556,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/developers/retrieving-developer-knowledge/SKILL.md",
           "mode": "100644",
-          "blob_sha": "123a151f2ad4b4acc08e0814cbb12a1abeb50f55",
-          "size_bytes": 8384,
+          "blob_sha": "aae7314082491b23a859c7e324b721c7eeed747b",
+          "size_bytes": 8404,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/identity/dpop-adoption/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6f56bcbcedc86a74ffa8978cb2d36b4a5f96e21a",
-          "size_bytes": 11608,
+          "blob_sha": "c13a26f6bf07a039af1a87510ae94c31428708d0",
+          "size_bytes": 11628,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/identity/sign-in-with-google-web/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ede3e3f23f7f0eb2a7c8cf1e6abc097e043d6f4f",
-          "size_bytes": 17475,
+          "blob_sha": "3aed1a3473242ec9602c44b377f81a7db4b0ff0b",
+          "size_bytes": 17495,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/platform-devices/litert-google-tensor/SKILL.md",
           "mode": "100644",
-          "blob_sha": "054acba89c32d0add5afde688ad981fac3bf5d91",
-          "size_bytes": 36775,
+          "blob_sha": "8f9689de7fb3ec59317b58ffa907c5ff5fadf720",
+          "size_bytes": 36795,
           "classification": "skill_path_candidate"
         }
       ],
@@ -11618,7 +11634,7 @@
       "default_branch": "main",
       "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
       "tree_sha": "224b363928698e143876aef008232ed73d8e6f81",
-      "checked_at": "2026-12-03T09:16:47.702285+00:00",
+      "checked_at": "2026-12-04T16:10:31.057438+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -12270,9 +12286,9 @@
       "publisher_account": "stripe",
       "repository_url": "https://github.com/stripe/ai",
       "default_branch": "main",
-      "commit_sha": "01bd54e0b118857b88bc6815c636f9e2198d3a06",
-      "tree_sha": "5285f672d3f484a5e1060a9e99f5d043f16d9abe",
-      "checked_at": "2026-12-03T09:17:05.705038+00:00",
+      "commit_sha": "eef60419cb8b99eeef7e2cc3dce4d8bd05ae053c",
+      "tree_sha": "d09ca1dad95d6d5127fe24a1f1e319736c1f6a08",
+      "checked_at": "2026-12-04T16:10:50.826632+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -12434,8 +12450,8 @@
         {
           "path": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12448,8 +12464,8 @@
         {
           "path": "providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12511,8 +12527,8 @@
         {
           "path": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12525,8 +12541,8 @@
         {
           "path": "providers/antigravity/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12588,8 +12604,8 @@
         {
           "path": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12602,8 +12618,8 @@
         {
           "path": "providers/claude/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12665,8 +12681,8 @@
         {
           "path": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12679,8 +12695,8 @@
         {
           "path": "providers/cursor/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12742,8 +12758,8 @@
         {
           "path": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12756,8 +12772,8 @@
         {
           "path": "providers/gemini/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12819,8 +12835,8 @@
         {
           "path": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12833,8 +12849,8 @@
         {
           "path": "providers/grok/plugin/skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         },
         {
@@ -12896,8 +12912,8 @@
         {
           "path": "skills/stripe-implementation-planner/SKILL.md",
           "mode": "100644",
-          "blob_sha": "186b66a83f6a507ddd6fc6e095015dfa3f1e4d02",
-          "size_bytes": 6354,
+          "blob_sha": "7094fc7e15f1db7f6b5a203e017f7aec60053cda",
+          "size_bytes": 6480,
           "classification": "skill_path_candidate"
         },
         {
@@ -12910,8 +12926,8 @@
         {
           "path": "skills/stripe-projects/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1f83d2037f51244e8fb7ef7fde1081f731ff3991",
-          "size_bytes": 8841,
+          "blob_sha": "b566bed86ce1046b786675275f1ce8558c8e0055",
+          "size_bytes": 9384,
           "classification": "skill_path_candidate"
         }
       ],
@@ -12925,7 +12941,7 @@
       "default_branch": "main",
       "commit_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "tree_sha": "77010fc5aba378d5e2d9b07e6c00385b112b5dad",
-      "checked_at": "2026-12-03T09:17:09.452341+00:00",
+      "checked_at": "2026-12-04T16:10:55.619894+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -13020,9 +13036,9 @@
       "publisher_account": "vercel-labs",
       "repository_url": "https://github.com/vercel-labs/skills",
       "default_branch": "main",
-      "commit_sha": "48b26c69ffee94fe2208b77230204f5200d76a80",
-      "tree_sha": "85913cea39f3171752a17b8ce1c58fc93195cbd9",
-      "checked_at": "2026-12-03T09:17:10.435230+00:00",
+      "commit_sha": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "tree_sha": "bbacff1860138968c1037eb6236ea6f98c5ae21a",
+      "checked_at": "2026-12-04T16:10:56.618563+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -13105,7 +13121,7 @@
       "default_branch": "main",
       "commit_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "tree_sha": "15542ab21601f457d973bd6510fd74812ec795ba",
-      "checked_at": "2026-12-03T09:16:25.131846+00:00",
+      "checked_at": "2026-12-04T16:10:05.823450+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -13231,7 +13247,7 @@
       "default_branch": "main",
       "commit_sha": "41d4d9afb04a62a4ced3285326998b44895493b1",
       "tree_sha": "ca5f77a571023fc1225166a0f398d64f0f316cae",
-      "checked_at": "2026-12-03T09:16:33.661667+00:00",
+      "checked_at": "2026-12-04T16:10:15.741257+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -13726,7 +13742,7 @@
       "default_branch": "main",
       "commit_sha": "4c84072e38c381581b8217a314211d24cc20a4d3",
       "tree_sha": "efa936eea42e38e36cedb16ede423764c50a21f5",
-      "checked_at": "2026-12-03T09:16:34.643043+00:00",
+      "checked_at": "2026-12-04T16:10:16.869240+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -15188,9 +15204,9 @@
       "publisher_account": "LinklyAI",
       "repository_url": "https://github.com/LinklyAI/best-skills",
       "default_branch": "main",
-      "commit_sha": "a06e787434a63af50221b5b91dc1da3c92ba7682",
-      "tree_sha": "d3230e23315e6cbbbd649d2b8d8e96a668d1961c",
-      "checked_at": "2026-12-03T09:16:36.338567+00:00",
+      "commit_sha": "91e9734cfe70834242004d50c483b93d7f2983a0",
+      "tree_sha": "5c4f4ff8bfbbbe8abdb71de6eb742b68cea799ba",
+      "checked_at": "2026-12-04T16:10:18.358898+00:00",
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "license_key": "other",
@@ -15228,7 +15244,7 @@
       "default_branch": "main",
       "commit_sha": "8cefe4cc729cf388ba3591510faa080df89ede4f",
       "tree_sha": "096f836cca78133683d10a348c1eb7d955536316",
-      "checked_at": "2026-12-03T09:16:09.312455+00:00",
+      "checked_at": "2026-12-04T16:09:52.459143+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -15339,7 +15355,7 @@
       "default_branch": "main",
       "commit_sha": "b39023a486b5b8ae97a5aa4cc2913dd6d5a3951c",
       "tree_sha": "8c65d2cd5134a800b5d5dd3e8defe74df4d50f40",
-      "checked_at": "2026-12-03T09:16:10.283697+00:00",
+      "checked_at": "2026-12-04T16:09:53.428582+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -15417,9 +15433,9 @@
       "publisher_account": "github",
       "repository_url": "https://github.com/github/awesome-copilot",
       "default_branch": "main",
-      "commit_sha": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
-      "tree_sha": "816a8eac96f397ba58f3491248bfd78689c68bea",
-      "checked_at": "2026-12-03T09:16:28.989703+00:00",
+      "commit_sha": "43a11657b19afaa96568f4736a14f80583b8f583",
+      "tree_sha": "6e788d55c326315e90b43072176cd36a3357a114",
+      "checked_at": "2026-12-04T16:10:10.292919+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -15427,8 +15443,8 @@
       "license_files": [
         {
           "path": ".github/scripts/lib/license.mjs",
-          "blob_sha": "a6931c64e856e85487c3663ba81d48ef5f8c8cb2",
-          "size_bytes": 6767,
+          "blob_sha": "4cd185447abcb3f14404c127d0de69e47caa766c",
+          "size_bytes": 7257,
           "mode": "100644"
         },
         {
@@ -15557,6 +15573,7 @@
       ],
       "skill_paths": [
         ".github/skills/agentic-workflows/SKILL.md",
+        ".github/skills/awesome-copilot-plugin-review/SKILL.md",
         ".github/skills/code-review/SKILL.md",
         ".github/skills/create-canvas-extension/SKILL.md",
         "skills/acquire-codebase-knowledge/SKILL.md",
@@ -16053,10 +16070,17 @@
           "classification": "skill_path_candidate"
         },
         {
+          "path": ".github/skills/awesome-copilot-plugin-review/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "3bfb73e8ad318ff4c8955bec9ad07d479e5c5099",
+          "size_bytes": 16381,
+          "classification": "skill_path_candidate"
+        },
+        {
           "path": ".github/skills/code-review/SKILL.md",
           "mode": "100644",
-          "blob_sha": "fa5a3cd651c1c86ed6aee0b1593e31fb5dd46beb",
-          "size_bytes": 9718,
+          "blob_sha": "d61af1f766d139e9ba4f9de3ca156abf0f36fdac",
+          "size_bytes": 12093,
           "classification": "skill_path_candidate"
         },
         {
@@ -19465,7 +19489,7 @@
       "default_branch": "main",
       "commit_sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
       "tree_sha": "677eb391b345edca8d0723ba6929d5a076df0020",
-      "checked_at": "2026-12-03T09:16:31.724119+00:00",
+      "checked_at": "2026-12-04T16:10:13.484613+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -19649,7 +19673,7 @@
       "default_branch": "main",
       "commit_sha": "38835a02bce7ef1461a27a93e06e7f534dea3aca",
       "tree_sha": "1c34c738ccc77e2e20846b1663d16a23f3b1a4ad",
-      "checked_at": "2026-12-03T09:16:39.037336+00:00",
+      "checked_at": "2026-12-04T16:10:21.370634+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -20483,7 +20507,7 @@
       "default_branch": "main",
       "commit_sha": "626f50fdf2934116eea2c5469339e03d2d524e83",
       "tree_sha": "7b540a0daddeab872fafc0d0ca4e5cff52c80b3d",
-      "checked_at": "2026-12-03T09:16:40.820332+00:00",
+      "checked_at": "2026-12-04T16:10:23.461879+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -20632,9 +20656,9 @@
       "publisher_account": "openai",
       "repository_url": "https://github.com/openai/codex-security",
       "default_branch": "main",
-      "commit_sha": "ae56ef060616d6f57cac934e33c81eb621842513",
-      "tree_sha": "746729b7bb14dc204b52b3b8e50f55d57e6e2477",
-      "checked_at": "2026-12-03T09:16:45.814434+00:00",
+      "commit_sha": "d8b5c2d96cab1f226530752d4ee16b2dfa1afc78",
+      "tree_sha": "109a1049f9b37c7ac0f846d35edb13957aaed333",
+      "checked_at": "2026-12-04T16:10:28.788661+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -20681,7 +20705,8 @@
         "plugins/codex-security/skills/validation/SKILL.md",
         "plugins/codex-security/skills/verify-fix/SKILL.md",
         "plugins/codex-security/skills/vulnerability-writeup/SKILL.md",
-        "sdk/typescript/docs/dependency-exploitability/SKILL.md"
+        "sdk/typescript/docs/dependency-exploitability/SKILL.md",
+        "sdk/typescript/docs/dependency-repository/SKILL.md"
       ],
       "paths": [
         {
@@ -20855,8 +20880,15 @@
         {
           "path": "sdk/typescript/docs/dependency-exploitability/SKILL.md",
           "mode": "100644",
-          "blob_sha": "79a7aa4192b7573aedef16dea1297cea3552190d",
-          "size_bytes": 14597,
+          "blob_sha": "51591c3c7a080f8b14d2403de8f1cf85b2366e8a",
+          "size_bytes": 18983,
+          "classification": "skill_path_candidate"
+        },
+        {
+          "path": "sdk/typescript/docs/dependency-repository/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "f1ac02cc71dc33ca915a7746d21adc65d3a10a1b",
+          "size_bytes": 17762,
           "classification": "skill_path_candidate"
         }
       ],
@@ -20870,7 +20902,7 @@
       "default_branch": "main",
       "commit_sha": "981b02c0c44058b595f3b4180002c3ae3c806d40",
       "tree_sha": "a7f3146f796196ee21d7477fe8cdcd096c1aadf5",
-      "checked_at": "2026-12-03T09:16:46.816230+00:00",
+      "checked_at": "2026-12-04T16:10:29.906518+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -25349,7 +25381,7 @@
       "default_branch": "main",
       "commit_sha": "34f93c1e409156958cc7c410ab1aa88ab512f10f",
       "tree_sha": "86a675008adf8327faf329df132c2d28536dc7e9",
-      "checked_at": "2026-12-03T09:16:37.158746+00:00",
+      "checked_at": "2026-12-04T16:10:19.317154+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -25385,9 +25417,9 @@
       "publisher_account": "NVIDIA",
       "repository_url": "https://github.com/NVIDIA/skills",
       "default_branch": "main",
-      "commit_sha": "b68e4f95d57295fcf2d9a035139564dacfa9e1c0",
-      "tree_sha": "f66c5e12e0d7bd3cfd06910eeb0c42b35984aeb8",
-      "checked_at": "2026-12-03T09:16:42.915431+00:00",
+      "commit_sha": "64080b8393eae955fd5deba57e37f2d5f18b33c7",
+      "tree_sha": "4de5d0bbb4614cffe309e627f0ad67073efbc621",
+      "checked_at": "2026-12-04T16:10:25.733081+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -25874,6 +25906,7 @@
         "skills/cudnn-compile-and-serialize/SKILL.md",
         "skills/cudnn-install/SKILL.md",
         "skills/cuml/SKILL.md",
+        "skills/cuopt-mip-algorithm-discovery/SKILL.md",
         "skills/cuopt-multi-objective-exploration/SKILL.md",
         "skills/cute-dsl-deprecation-migration/SKILL.md",
         "skills/dali-dynamic-mode/SKILL.md",
@@ -28196,6 +28229,13 @@
           "mode": "100644",
           "blob_sha": "2ded3d7c1a164399b2705fb76e4e9ff3169b8e4b",
           "size_bytes": 7564,
+          "classification": "skill_path_candidate"
+        },
+        {
+          "path": "skills/cuopt-mip-algorithm-discovery/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "fca0031b6c68fd48ea5b9b9e975e0f87d24e8858",
+          "size_bytes": 16157,
           "classification": "skill_path_candidate"
         },
         {
@@ -31231,9 +31271,9 @@
       "publisher_account": "OthmanAdi",
       "repository_url": "https://github.com/OthmanAdi/planning-with-files",
       "default_branch": "master",
-      "commit_sha": "fcd8e8c6657043b540e92665af2dff56237aa221",
-      "tree_sha": "137b6af4fa7f8bd601b01cee065bd2b7d75424ab",
-      "checked_at": "2026-12-03T09:16:48.540047+00:00",
+      "commit_sha": "fce3bd276d35a99b63c45fed6e126f9b3e7ba1de",
+      "tree_sha": "b27300fc182bcfe842f5ea6f9f1c971871b146ee",
+      "checked_at": "2026-12-04T16:10:31.927035+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -31279,127 +31319,127 @@
         {
           "path": ".agents/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2ef5eeea1a9ee9a6ef8579657fb055f4b9985c74",
-          "size_bytes": 39262,
+          "blob_sha": "5fa95d8452bf1712576cf18db67571881bb1514d",
+          "size_bytes": 39535,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".codebuddy/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4398ee8e0820d0af8f72f16aa9a78bd36a2ee73e",
-          "size_bytes": 14052,
+          "blob_sha": "e069a4df5a506fa0d9f59f66082211cf30259c45",
+          "size_bytes": 14325,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".codex/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "b88d1cf781ed6ac2e036d0a274be6585fbdbb10b",
-          "size_bytes": 13741,
+          "blob_sha": "4d1dcbeb0b68a74a19bd64292430ed2d05b6fbf3",
+          "size_bytes": 14014,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".continue/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "6ea5ea1c803487795ff6dc82ea6181dcfae8a982",
-          "size_bytes": 13958,
+          "blob_sha": "9a20438b31031e230d714f07063cce25eb677fb4",
+          "size_bytes": 14231,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".cursor/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "5027b320c3c1c978b7b489d901d4db3901a8fe9b",
-          "size_bytes": 13689,
+          "blob_sha": "f4403ca8419e6b1d8a7042f71122b43b1ca78f27",
+          "size_bytes": 13962,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".factory/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a8af1c109893a37565d53b01bdd2d3f34afeab0a",
-          "size_bytes": 13977,
+          "blob_sha": "68f92e03a7f6abd6334f665056cb875eada2bd35",
+          "size_bytes": 14250,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".gemini/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a1f64f93b55e3d15b7f3c7f09a5a426481ad8c8f",
-          "size_bytes": 13885,
+          "blob_sha": "33e939ea4adffab18cec3079eb2c6f53453e94a0",
+          "size_bytes": 14158,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".hermes/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1e79eeb8096180cd18717c37fa672af380930de4",
-          "size_bytes": 15590,
+          "blob_sha": "59d723fe8c55aecfe688d537d0bbcb1388946431",
+          "size_bytes": 15863,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".kiro/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a34dd85f17cbf15ebd720e3f820aa8c22a88aeae",
-          "size_bytes": 9797,
+          "blob_sha": "1970c2347cc9107a0d6eef9b48bfe154fe81acaa",
+          "size_bytes": 10070,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".mastracode/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "50d0739c236965b83a1773ee92071cc16bc8fcc7",
-          "size_bytes": 13728,
+          "blob_sha": "5e054e9d2117e9eba10e4880f387916760a547aa",
+          "size_bytes": 14001,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".opencode/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d6fdceed02f1a7aacc746dcef21bc9fef6c0ad52",
-          "size_bytes": 15802,
+          "blob_sha": "8c9d426554cdead7ff9203dacad79bc4fb612a28",
+          "size_bytes": 16075,
           "classification": "skill_path_candidate"
         },
         {
           "path": ".pi/skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "239d8c4015c444f9c516286dc1edae7ead8f7817",
-          "size_bytes": 42454,
+          "blob_sha": "5da03bddd589080152edb54989515e904495ffa3",
+          "size_bytes": 42727,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/i18n/planning-with-files-ar/SKILL.md",
           "mode": "100644",
-          "blob_sha": "360ee9ee2b84887bcc18304e8127b5ab9c76740b",
-          "size_bytes": 21036,
+          "blob_sha": "fa84afc6955a4ae1634742d4fd39d918174c63ce",
+          "size_bytes": 21489,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/i18n/planning-with-files-de/SKILL.md",
           "mode": "100644",
-          "blob_sha": "c00d4352ef77c3a087163a7c8c8247fe5d33f555",
-          "size_bytes": 16713,
+          "blob_sha": "9987f01639a9b6e4c9a90619e928c369b08f455e",
+          "size_bytes": 17048,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/i18n/planning-with-files-es/SKILL.md",
           "mode": "100644",
-          "blob_sha": "d51346470d37055a1f7af5e7f98feda031d20653",
-          "size_bytes": 17276,
+          "blob_sha": "696a07b83b21b682c211fa98b3638b8b862a4453",
+          "size_bytes": 17567,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/i18n/planning-with-files-zh/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f9b2d81eb6c17b3476e16d0899235da2f583d693",
-          "size_bytes": 14853,
+          "blob_sha": "c83afe9413f843ffea032190db9e1ed54e32b0b5",
+          "size_bytes": 15097,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/i18n/planning-with-files-zht/SKILL.md",
           "mode": "100644",
-          "blob_sha": "7327998837657b66d511f6b6bd0b7f0724658e67",
-          "size_bytes": 14910,
+          "blob_sha": "a55de6ded39c2890a995888ef10f252c4da6471e",
+          "size_bytes": 15163,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/planning-with-files/SKILL.md",
           "mode": "100644",
-          "blob_sha": "239d8c4015c444f9c516286dc1edae7ead8f7817",
-          "size_bytes": 42454,
+          "blob_sha": "5da03bddd589080152edb54989515e904495ffa3",
+          "size_bytes": 42727,
           "classification": "skill_path_candidate"
         }
       ],
@@ -31413,7 +31453,7 @@
       "default_branch": "main",
       "commit_sha": "6b9ed0552d5116ee33d0e211dfa6681f2f5bdffe",
       "tree_sha": "d64441f0cae3c49cc1c0cc6ecdb3e26d369a7455",
-      "checked_at": "2026-12-03T09:17:04.861704+00:00",
+      "checked_at": "2026-12-04T16:10:49.793234+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -33411,7 +33451,7 @@
       "default_branch": "master",
       "commit_sha": "f5a195992d84c8fb075b0176d666967cd07d2081",
       "tree_sha": "9648c598ed36e00e878390cc6f8cefa53e35db9e",
-      "checked_at": "2026-12-03T09:16:12.356631+00:00",
+      "checked_at": "2026-12-04T16:09:55.561240+00:00",
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "license_key": "other",
@@ -33449,7 +33489,7 @@
       "default_branch": "main",
       "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
       "tree_sha": "4450b7e0560c868bae9cb05303527af1d4025ad7",
-      "checked_at": "2026-12-03T09:16:21.378368+00:00",
+      "checked_at": "2026-12-04T16:10:01.838974+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -33902,9 +33942,9 @@
       "publisher_account": "expo",
       "repository_url": "https://github.com/expo/skills",
       "default_branch": "main",
-      "commit_sha": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
-      "tree_sha": "f6c796ad4b095a61fdea368b27d92aa6abb7b56b",
-      "checked_at": "2026-12-03T09:16:25.962830+00:00",
+      "commit_sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "tree_sha": "c2d2c54d2ee684502dc31f35b6e82cb3e249f1b5",
+      "checked_at": "2026-12-04T16:10:06.917157+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -33933,7 +33973,6 @@
         "AUX-FA-750PLUS"
       ],
       "skill_paths": [
-        ".claude/skills/expo-skill-eval/SKILL.md",
         "plugins/expo-experiments/skills/expo-mascot/SKILL.md",
         "plugins/expo-experiments/skills/expo-migrate-module/SKILL.md",
         "plugins/expo/skills/eas-app-stores/SKILL.md",
@@ -33961,13 +34000,6 @@
         "plugins/expo/skills/expo-web-to-native/SKILL.md"
       ],
       "paths": [
-        {
-          "path": ".claude/skills/expo-skill-eval/SKILL.md",
-          "mode": "100644",
-          "blob_sha": "b36a01700aab54219164e5b153058c3aecb1ff93",
-          "size_bytes": 48446,
-          "classification": "skill_path_candidate"
-        },
         {
           "path": "plugins/expo-experiments/skills/expo-mascot/SKILL.md",
           "mode": "100644",
@@ -34006,8 +34038,8 @@
         {
           "path": "plugins/expo/skills/eas-simulator/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8ce7894282df720c55d64632b0b884b6a6894c30",
-          "size_bytes": 25093,
+          "blob_sha": "ea24aa31c97a71df5367b0d18cbf6ab4428687bf",
+          "size_bytes": 25177,
           "classification": "skill_path_candidate"
         },
         {
@@ -34132,8 +34164,8 @@
         {
           "path": "plugins/expo/skills/expo-upgrade/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bea523ecb8f86656ac1458052e0dc2b8e42165f2",
-          "size_bytes": 8048,
+          "blob_sha": "3d56818ed1b0dee395b51c7b5dd1fb857a6e43f7",
+          "size_bytes": 8146,
           "classification": "skill_path_candidate"
         },
         {
@@ -34154,7 +34186,7 @@
       "default_branch": "master",
       "commit_sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
       "tree_sha": "ac885efd670351e2589c4ede04d75a014318d558",
-      "checked_at": "2026-12-03T09:16:32.712767+00:00",
+      "checked_at": "2026-12-04T16:10:14.668610+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -34190,9 +34222,9 @@
       "publisher_account": "mattpocock",
       "repository_url": "https://github.com/mattpocock/skills",
       "default_branch": "main",
-      "commit_sha": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "tree_sha": "2bada6442aa71ae1a1b0435911df1eff8c58046d",
-      "checked_at": "2026-12-03T09:16:37.915822+00:00",
+      "commit_sha": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "tree_sha": "9fd9ba355b73bcf4347ca48071dcbe3f13848766",
+      "checked_at": "2026-12-04T16:10:20.187162+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -34255,15 +34287,15 @@
         {
           "path": "skills/engineering/ask-matt/SKILL.md",
           "mode": "100644",
-          "blob_sha": "4bfeeb61dae548b8b7754c4fba7bd40ab3926099",
-          "size_bytes": 12594,
+          "blob_sha": "8d6256be93d5ab480a61351c63ea23d3261dfd8a",
+          "size_bytes": 12621,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/engineering/code-review/SKILL.md",
           "mode": "100644",
-          "blob_sha": "83183e0ad36fd0eef25d37c7e483284b7e34c1f0",
-          "size_bytes": 6721,
+          "blob_sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
+          "size_bytes": 6706,
           "classification": "skill_path_candidate"
         },
         {
@@ -34283,8 +34315,8 @@
         {
           "path": "skills/engineering/domain-modeling/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
-          "size_bytes": 3346,
+          "blob_sha": "310b16e0b7147a1f566921273829574c11e02b39",
+          "size_bytes": 3426,
           "classification": "skill_path_candidate"
         },
         {
@@ -34297,22 +34329,22 @@
         {
           "path": "skills/engineering/implement-spec/SKILL.md",
           "mode": "100644",
-          "blob_sha": "73d36c23958bd04423ba3ded1c90ff0d0b858b72",
-          "size_bytes": 2835,
+          "blob_sha": "d7e58a82322099dc429be410d6558505f0d861d0",
+          "size_bytes": 2930,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/engineering/implement/SKILL.md",
           "mode": "100644",
-          "blob_sha": "0ec4ea9e7a39a91043659dc7b349948e291b472f",
-          "size_bytes": 652,
+          "blob_sha": "0bdad7612a70fdf6f6dbd7be50eac9f6969a2318",
+          "size_bytes": 675,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
           "mode": "100644",
-          "blob_sha": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
-          "size_bytes": 6028,
+          "blob_sha": "db3607813c0ed43f546253376f7389a091f39ca7",
+          "size_bytes": 5967,
           "classification": "skill_path_candidate"
         },
         {
@@ -34325,8 +34357,8 @@
         {
           "path": "skills/engineering/prototype/SKILL.md",
           "mode": "100644",
-          "blob_sha": "a0044501fe0d385b4d8575b610188ede9b236ccf",
-          "size_bytes": 2931,
+          "blob_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+          "size_bytes": 2603,
           "classification": "skill_path_candidate"
         },
         {
@@ -34339,15 +34371,15 @@
         {
           "path": "skills/engineering/retro/SKILL.md",
           "mode": "100644",
-          "blob_sha": "12149acf2dd23b4514dec57b04a6293eaa1352fa",
-          "size_bytes": 4369,
+          "blob_sha": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
+          "size_bytes": 4379,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2df0b07981718fa5d9a51526dfbcaee87e3a543d",
-          "size_bytes": 7526,
+          "blob_sha": "1b13013a206022b37cc2dffad104834c52792777",
+          "size_bytes": 7464,
           "classification": "skill_path_candidate"
         },
         {
@@ -34381,8 +34413,8 @@
         {
           "path": "skills/engineering/wayfinder/SKILL.md",
           "mode": "100644",
-          "blob_sha": "975d6bf9c0a49d18a651f3335e0b4dcf8650fe31",
-          "size_bytes": 12408,
+          "blob_sha": "ae9a3a3884a978e7661e65bf3b08c30699659e27",
+          "size_bytes": 12256,
           "classification": "skill_path_candidate"
         },
         {
@@ -34541,9 +34573,9 @@
       "publisher_account": "nextlevelbuilder",
       "repository_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "default_branch": "main",
-      "commit_sha": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
-      "tree_sha": "311aaf4a9058a2f902113f1c2673901245be6de5",
-      "checked_at": "2026-12-03T09:16:41.714216+00:00",
+      "commit_sha": "6bebbb93e759b849b259e86804f1b281aacd3ddc",
+      "tree_sha": "a519dbd4256ef2e33da02e61ee623929b20f9af4",
+      "checked_at": "2026-12-04T16:10:24.344457+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -34632,8 +34664,8 @@
         {
           "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
           "mode": "100644",
-          "blob_sha": "64366d50b96911a3d9f29d898371fa4b29d28c3e",
-          "size_bytes": 17960,
+          "blob_sha": "ba697093a63f4831d08e3fa09203592125e17d9b",
+          "size_bytes": 18121,
           "classification": "skill_path_candidate"
         },
         {
@@ -34689,7 +34721,7 @@
       "default_branch": "main",
       "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "tree_sha": "8fddc972a73e9af7501442df0e638d8e29842b6b",
-      "checked_at": "2026-12-03T09:16:43.943019+00:00",
+      "checked_at": "2026-12-04T16:10:26.796835+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -34840,7 +34872,7 @@
       "default_branch": "main",
       "commit_sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
       "tree_sha": "116f491a4c7dd08be31686f7cb645a3936cf18d5",
-      "checked_at": "2026-12-03T09:16:44.848474+00:00",
+      "checked_at": "2026-12-04T16:10:27.694062+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -34931,9 +34963,9 @@
       "publisher_account": "pbakaus",
       "repository_url": "https://github.com/pbakaus/impeccable",
       "default_branch": "main",
-      "commit_sha": "85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1",
-      "tree_sha": "4bfd2ea7e6da7f065acb1844e27ff0e16c842d01",
-      "checked_at": "2026-12-03T09:16:49.519116+00:00",
+      "commit_sha": "63469aab280ac4e0829ef97f85f7a224c85569ca",
+      "tree_sha": "5153a90e9a9be2ae0f9eeec86027214cc7d7e319",
+      "checked_at": "2026-12-04T16:10:32.927078+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -35191,7 +35223,7 @@
       "default_branch": "main",
       "commit_sha": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
       "tree_sha": "b47f917213f9adbb1554a39834961ead25c2bff0",
-      "checked_at": "2026-12-03T09:16:50.334869+00:00",
+      "checked_at": "2026-12-04T16:10:33.787719+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -35798,7 +35830,7 @@
       "default_branch": "main",
       "commit_sha": "eed909d2b3a039b37da40b6c1e52602da44ff6ed",
       "tree_sha": "bcde9288641c87b0be9af639a899bc2e1231e2d2",
-      "checked_at": "2026-12-03T09:16:53.171319+00:00",
+      "checked_at": "2026-12-04T16:10:36.487112+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -35860,7 +35892,7 @@
       "default_branch": "main",
       "commit_sha": "74708dab4b3f81a9845803c3f642a4f7d443af69",
       "tree_sha": "be05e626dc555ab37636c0027129a4f252fc2426",
-      "checked_at": "2026-12-03T09:16:54.027312+00:00",
+      "checked_at": "2026-12-04T16:10:37.370272+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -36115,7 +36147,7 @@
       "default_branch": "main",
       "commit_sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
       "tree_sha": "fa768d7964699e5f249bb874ca9c295d13902f8e",
-      "checked_at": "2026-12-03T09:16:54.848669+00:00",
+      "checked_at": "2026-12-04T16:10:38.316700+00:00",
       "license_spdx": null,
       "license_name": null,
       "license_key": null,
@@ -36250,7 +36282,7 @@
       "default_branch": "main",
       "commit_sha": "6b989d6490589647c4c164f7f55c2797cf322f04",
       "tree_sha": "659f7bc4dc7d27cb2635f271aa55fa2d41360d2f",
-      "checked_at": "2026-12-03T09:16:57.163868+00:00",
+      "checked_at": "2026-12-04T16:10:40.684152+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -36607,7 +36639,7 @@
       "default_branch": "main",
       "commit_sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "tree_sha": "f0caa69c2816cd975288ca33797eb8cfbcec0a1c",
-      "checked_at": "2026-12-03T09:17:06.543943+00:00",
+      "checked_at": "2026-12-04T16:10:51.918745+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -36654,7 +36686,7 @@
       "default_branch": "main",
       "commit_sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
       "tree_sha": "c5c5969f30963626f70c4a7cf2b1fe1f445e999c",
-      "checked_at": "2026-12-03T09:17:07.539377+00:00",
+      "checked_at": "2026-12-04T16:10:53.619226+00:00",
       "license_spdx": "CC-BY-SA-4.0",
       "license_name": "Creative Commons Attribution Share Alike 4.0 International",
       "license_key": "cc-by-sa-4.0",
@@ -37475,9 +37507,9 @@
       "publisher_account": "vercel-labs",
       "repository_url": "https://github.com/vercel-labs/agent-browser",
       "default_branch": "main",
-      "commit_sha": "6b86f23e8e453a7a4cc1a773824f32f628812881",
-      "tree_sha": "8b1f38ec62e5e4d8f1593d0b6aae12a8e2108e5b",
-      "checked_at": "2026-12-03T09:17:08.424234+00:00",
+      "commit_sha": "d4dff9dfdb2656785d3e3ede9ae89f28c06b8c7d",
+      "tree_sha": "ca84f577de5f5568c79d620129d40f77700217f2",
+      "checked_at": "2026-12-04T16:10:54.670007+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -37532,6 +37564,7 @@
         "skill-data/dogfood/SKILL.md",
         "skill-data/electron/SKILL.md",
         "skill-data/modern-web-guidance/SKILL.md",
+        "skill-data/poppy/SKILL.md",
         "skill-data/slack/SKILL.md",
         "skill-data/vercel-sandbox/SKILL.md",
         "skill-data/vercel/SKILL.md",
@@ -37556,8 +37589,8 @@
         {
           "path": "skill-data/core/SKILL.md",
           "mode": "100644",
-          "blob_sha": "ee55365ba80703a245f9e26ca2b701532af515d5",
-          "size_bytes": 18957,
+          "blob_sha": "0d0cc54dd44016a2b358173b372102fb5cb0f3bc",
+          "size_bytes": 19102,
           "classification": "skill_path_candidate"
         },
         {
@@ -37586,6 +37619,13 @@
           "mode": "100644",
           "blob_sha": "16b442f74d25292066edf116caa4e4664dd9b9dd",
           "size_bytes": 9977,
+          "classification": "skill_path_candidate"
+        },
+        {
+          "path": "skill-data/poppy/SKILL.md",
+          "mode": "100644",
+          "blob_sha": "a11bae5f2aa1f0aec3b612c930d125ad132688bf",
+          "size_bytes": 5844,
           "classification": "skill_path_candidate"
         },
         {
@@ -37634,7 +37674,7 @@
       "default_branch": "main",
       "commit_sha": "e7b96a35085bcfcf1f7e62368b2069caee492fa4",
       "tree_sha": "5de2daeff47edacc1f3716b34b5a159165153573",
-      "checked_at": "2026-12-03T09:16:15.775212+00:00",
+      "checked_at": "2026-12-04T16:09:56.726622+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -37832,7 +37872,7 @@
       "default_branch": "main",
       "commit_sha": "ecdeca6f760b56bb1b11c0a7c961f11b69cb87d5",
       "tree_sha": "d9bd2a20f15d624d9bd1e7b610d11c2686f75a2b",
-      "checked_at": "2026-12-03T09:16:22.297291+00:00",
+      "checked_at": "2026-12-04T16:10:02.963951+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -37994,7 +38034,7 @@
       "default_branch": "main",
       "commit_sha": "ebc80490a67b566b30c4a22407acd9f569650958",
       "tree_sha": "bc95449696ee004d76d28d66f9249e21fa377cd2",
-      "checked_at": "2026-12-03T09:16:27.048384+00:00",
+      "checked_at": "2026-12-04T16:10:08.007705+00:00",
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "license_key": "other",
@@ -38030,9 +38070,9 @@
       "publisher_account": "databricks",
       "repository_url": "https://github.com/databricks/databricks-agent-skills",
       "default_branch": "main",
-      "commit_sha": "2a28855c41524af28b7ac06ca192ffac264cb2e5",
-      "tree_sha": "3acffa28bce650c3db9b6a29c6658e2186c5f668",
-      "checked_at": "2026-12-03T09:16:23.365505+00:00",
+      "commit_sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+      "tree_sha": "23c39453b17de369c84c3a5d848a22ab84950ada",
+      "checked_at": "2026-12-04T16:10:04.023896+00:00",
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "license_key": "other",
@@ -38445,15 +38485,15 @@
         {
           "path": "plugins/databricks/antigravity/skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/antigravity/skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -38515,15 +38555,15 @@
         {
           "path": "plugins/databricks/antigravity/skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/antigravity/skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -38599,8 +38639,8 @@
         {
           "path": "plugins/databricks/antigravity/skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -38613,8 +38653,8 @@
         {
           "path": "plugins/databricks/antigravity/skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -38704,15 +38744,15 @@
         {
           "path": "plugins/databricks/claude/skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/claude/skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -38774,15 +38814,15 @@
         {
           "path": "plugins/databricks/claude/skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/claude/skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -38858,8 +38898,8 @@
         {
           "path": "plugins/databricks/claude/skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -38872,8 +38912,8 @@
         {
           "path": "plugins/databricks/claude/skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -38963,15 +39003,15 @@
         {
           "path": "plugins/databricks/codex/skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/codex/skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -39033,15 +39073,15 @@
         {
           "path": "plugins/databricks/codex/skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/codex/skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -39117,8 +39157,8 @@
         {
           "path": "plugins/databricks/codex/skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -39131,8 +39171,8 @@
         {
           "path": "plugins/databricks/codex/skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -39222,15 +39262,15 @@
         {
           "path": "plugins/databricks/copilot/skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/copilot/skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -39292,15 +39332,15 @@
         {
           "path": "plugins/databricks/copilot/skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/copilot/skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -39376,8 +39416,8 @@
         {
           "path": "plugins/databricks/copilot/skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -39390,8 +39430,8 @@
         {
           "path": "plugins/databricks/copilot/skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -39481,15 +39521,15 @@
         {
           "path": "plugins/databricks/cursor/skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/cursor/skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -39551,15 +39591,15 @@
         {
           "path": "plugins/databricks/cursor/skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "plugins/databricks/cursor/skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -39635,8 +39675,8 @@
         {
           "path": "plugins/databricks/cursor/skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -39649,8 +39689,8 @@
         {
           "path": "plugins/databricks/cursor/skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -39740,15 +39780,15 @@
         {
           "path": "skills/databricks-ai-runtime/SKILL.md",
           "mode": "100644",
-          "blob_sha": "2f131d79be81c168c236f1cf8bc0b468d77a8fc2",
-          "size_bytes": 32805,
+          "blob_sha": "4e50a07ab12c5e2fd4d62a33e5d7f42f247a95d0",
+          "size_bytes": 33191,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/databricks-aibi-dashboards/SKILL.md",
           "mode": "100644",
-          "blob_sha": "8a47dc9f89da377626713329d401e839095cd4c8",
-          "size_bytes": 23957,
+          "blob_sha": "712c21d775051f9011a1335e5c43847a3c774fd6",
+          "size_bytes": 24055,
           "classification": "skill_path_candidate"
         },
         {
@@ -39810,15 +39850,15 @@
         {
           "path": "skills/databricks-execution-compute/SKILL.md",
           "mode": "100644",
-          "blob_sha": "68a7e8210b9654abf99feaa100fd66fe8f8c0562",
-          "size_bytes": 10067,
+          "blob_sha": "984bb4c62954d47cc918d9f9edb980fcde61dab8",
+          "size_bytes": 10198,
           "classification": "skill_path_candidate"
         },
         {
           "path": "skills/databricks-genie-agents/SKILL.md",
           "mode": "100644",
-          "blob_sha": "1020c7cb91a6c10b61bdbf9e718a75eded4dd935",
-          "size_bytes": 6267,
+          "blob_sha": "6466e82c8a348666feb4eabb29e90f1695d87fbd",
+          "size_bytes": 6472,
           "classification": "skill_path_candidate"
         },
         {
@@ -39894,8 +39934,8 @@
         {
           "path": "skills/databricks-pipelines/SKILL.md",
           "mode": "100644",
-          "blob_sha": "853f258a799406ea37c2ba7bfb4dddd4b9290661",
-          "size_bytes": 14899,
+          "blob_sha": "850e1e3391916867c6f4b5c29c35b220669cfc1c",
+          "size_bytes": 14933,
           "classification": "skill_path_candidate"
         },
         {
@@ -39908,8 +39948,8 @@
         {
           "path": "skills/databricks-sandbox/SKILL.md",
           "mode": "100644",
-          "blob_sha": "bef3e3af0b37d139d23f49eafdfa7fa64b22dd4f",
-          "size_bytes": 9124,
+          "blob_sha": "1ee8e7580f95fc9099b47f239b6568ae439d2aad",
+          "size_bytes": 9326,
           "classification": "skill_path_candidate"
         },
         {
@@ -40000,7 +40040,7 @@
       "default_branch": "main",
       "commit_sha": "a582c51ee29d0f35e6ac321340796f77d43da733",
       "tree_sha": "e908e2dbcdcde94ebd1e5c5dc73cd4c7c12a1104",
-      "checked_at": "2026-12-03T09:16:28.015301+00:00",
+      "checked_at": "2026-12-04T16:10:08.958484+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -40288,9 +40328,9 @@
       "publisher_account": "prisma",
       "repository_url": "https://github.com/prisma/orm",
       "default_branch": "main",
-      "commit_sha": "67eb156f31627aaf972993e456e782405bee9aa8",
-      "tree_sha": "b200de2c3265ae71581dbcc0b4944ada67fc1cbc",
-      "checked_at": "2026-12-03T09:16:52.118389+00:00",
+      "commit_sha": "8e90ba30636745c2b7521c8cf1b7ef8395ab1b60",
+      "tree_sha": "9d0de3b40eb185bb4c1c80356874f8885daa2c2b",
+      "checked_at": "2026-12-04T16:10:35.418858+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
@@ -40502,7 +40542,7 @@
       "default_branch": "main",
       "commit_sha": "2dcef7c62417bd2ec4671fce4621bb1e8cce48d0",
       "tree_sha": "62fbb5a320b133f5a8b52568f6af7b8354eab7cb",
-      "checked_at": "2026-12-03T09:16:56.060789+00:00",
+      "checked_at": "2026-12-04T16:10:39.315028+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -40554,9 +40594,9 @@
       "publisher_account": "shadcn-ui",
       "repository_url": "https://github.com/shadcn-ui/ui",
       "default_branch": "main",
-      "commit_sha": "d35b36a3372fbea6da3efd33167813bf29491f07",
-      "tree_sha": "21e557610bdcc168e925f463ced90031bf593074",
-      "checked_at": "2026-12-03T09:16:58.144213+00:00",
+      "commit_sha": "a3ba5d44947e53034ac124f728e20b3b5b20e53f",
+      "tree_sha": "563eaec6321a9b156c173cea7f4775c1abbe350a",
+      "checked_at": "2026-12-04T16:10:42.596418+00:00",
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "license_key": "mit",
@@ -40593,8 +40633,8 @@
         {
           "path": "skills/shadcn/SKILL.md",
           "mode": "100644",
-          "blob_sha": "54da13fb6fdca971ec9ee4651cf5ff2cdab2236d",
-          "size_bytes": 21606,
+          "blob_sha": "13c9260a410d3d35676be1acbbe5cce606cbbde6",
+          "size_bytes": 22307,
           "classification": "skill_path_candidate"
         }
       ],
@@ -40608,7 +40648,7 @@
       "default_branch": "main",
       "commit_sha": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
       "tree_sha": "09c4799abecd6cb89d219282356e27bcb2fbe7d6",
-      "checked_at": "2026-12-03T09:16:24.255401+00:00",
+      "checked_at": "2026-12-04T16:10:04.986587+00:00",
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "license_key": "other",
@@ -42358,7 +42398,7 @@
       "default_branch": "main",
       "commit_sha": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
       "tree_sha": "f27f8525b016570287e99ba8b9fbd5725d8aca78",
-      "checked_at": "2026-12-03T09:16:29.863487+00:00",
+      "checked_at": "2026-12-04T16:10:11.372654+00:00",
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "license_key": "apache-2.0",
