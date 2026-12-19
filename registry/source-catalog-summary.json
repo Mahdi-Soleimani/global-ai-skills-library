@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T14:11:14+00:00",
+  "generated_at": "2026-12-19T13:27:30+00:00",
   "source_repository_count": 57,
-  "source_record_count": 4800,
-  "distinct_repository_path_count": 4793,
-  "immutable_revision_count": 4800,
-  "commit_pinned_record_count": 4800,
+  "source_record_count": 4814,
+  "distinct_repository_path_count": 4807,
+  "immutable_revision_count": 4814,
+  "commit_pinned_record_count": 4814,
   "legacy_unpinned_record_count": 0,
   "downloaded_record_count": 9,
   "private_collected_record_count": 0,
   "collection_status_counts": {
-    "not_collected": 4791,
+    "not_collected": 4805,
     "publicly_mirrored": 9
   },
   "collection_license_status_counts": {
-    "not_collected": 4800
+    "not_collected": 4814
   },
   "public_mirror_status_counts": {
     "published_publicly_with_attribution": 9,
     "reference_only_no_redistribution_permission_assumed": 1173,
-    "reference_only_until_file_level_rights_and_license_evidence_review": 3618
+    "reference_only_until_file_level_rights_and_license_evidence_review": 3632
   },
   "historical_package_metadata_only_count": 0,
   "publicly_mirrored_record_count": 9,
   "license_assessment_counts": {
     "no_license_identified": 1173,
-    "repository_license_metadata_only": 3627
+    "repository_license_metadata_only": 3641
   },
   "third_party_attribution_preserved": true,
   "exclusive_ownership_claimed": false,
